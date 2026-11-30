@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-92-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--11--26-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-94-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--11--30-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -14,17 +14,16 @@ This list tracks what's currently public, what's being worked on, and where to p
 
 ## New this week
 
-Added between 2026-11-20 and 2026-11-26 (derived from git history).
+Added between 2026-11-24 and 2026-11-30 (derived from git history).
 
-- [Flipper One Kickstarter](https://www.kickstarter.com/projects/flipper-devices/flipper-one) - Official crowdfunding campaign for the first production run, open from November 17 to December 17, 2026, with a $399 public tier and shipping estimated for July 2027 (per launch coverage). _(Official resources)_
-- [Flipper One Development (Morgoth-Operations)](https://github.com/Morgoth-Operations/Flipper-One-Development) - Community notes, build scripts and changes for running and building Flipper OS on a Banana Pi BPI-M5 Pro (the same hardware as the ArmSoM Sige5, Flipper OS target `sige5`) as a stand-in until Flipper One hardware is available: board bring-up from microSD, a Wi-Fi overlay and a working local image build. _(Boot, kernel, and userspace)_
 - [flipperone-mcu-toolchain](https://github.com/flipperdevices/flipperone-mcu-toolchain) - Official, versioned and hash-verified bundle of everything needed to build, flash, debug and lint the RP2350 MCU firmware (Arm GCC with GDB, Pico SDK, picotool and pioasm, OpenOCD, CMake, Ninja, Python with protobuf tooling, clang-format and clang-tidy), shipped as archives for Linux, macOS and Windows and as a Docker image. _(MCU firmware)_
 - [flipperone-profileguard](https://github.com/Avimuller1102/flipperone-profileguard) - Community, hardware-free security tests that run the real `flipper-accountdb.awk` from `flipperos-btrfs-tools` on synthetic scenarios to check how Flipper OS merges `passwd`, `shadow`, `group` and `gshadow` when a profile moves onto a newer build. _(Testing and developer tooling)_
-- [DOOM on reComputer RK3576 with FlipCTL](https://github.com/inteintegrity/doom-rk3576) - One-script setup of FlipCTL plus a DOOM app (dsda-doom with Freedoom data, no commercial WAD needed) on a reComputer RK3576 running Debian Bookworm-based Armbian, played from a PC browser over an SSH tunnel. _(Community tools)_
+- [flipper-one-mcu-emulator](https://github.com/flipperdevices/flipper-one-mcu-emulator) - Official Flipper Devices fork of the m33mu Cortex-M33 (ARMv8-M) emulator, which runs firmware without hardware from a TUI, the command line or CI, with a GDB server; its default `flipper-one` branch adds RP2350 models for the Flipper One MCU, such as PIO and DMA, I2C, ADC inputs and the 3.5 mm jack, display frames, a USB host model with a CDC ACM console, and a host CPU model acting as the Linux `flipper-one-mcu` driver. _(Testing and developer tooling)_
 - [FlipperOneISO](https://github.com/Armand220/FlipperOneISO) - Unofficial bootable x86_64 live ISO (Debian 13) of Flipper One OS for VirtualBox or VMware, built from unmodified official `flipperone-linux-build-scripts`, `flipctl-slint` and `flipctl-apps`: a handheld mode with FlipCTL alone on screen driven by keyboard and mouse, and a KDE Plasma desktop mode, with simulated Wi-Fi. _(Community tools)_
 - [pocketfuzz](https://github.com/interfecto/pocketfuzz) - Network fuzzer for testing your own devices that replays a recorded session (JSON or pcap) with one message changed per case, probes the target and saves the cases before a failure; the Python engine and CLI work, while the Flipper One app has not run on hardware yet. _(Community tools)_
 - [FlipperOneEmu](https://github.com/KaraZajac/FlipperOneEmu) - Unofficial single QEMU machine that emulates both Flipper One chips to run their unmodified firmware: the RP2350 boot ROM and MCU firmware (screen, buttons, touchpad, LEDs, haptics) alongside the RK3576 running Flipper OS with FlipCTL; sibling of the author's FlipperZeroEmu. _(Community tools)_
 - [Wi-Fi Analyzer for reComputer RK3576](https://github.com/inteintegrity/rk3576-wifi-analyzer) - Read-only Wi-Fi access-point scanner app (Rust, `flipctl-app` and Slint, ARM64 AppImage) that runs inside the FlipCTL WebUI on a reComputer RK3576: network list, AP details and 2.4 / 5 GHz channel charts on the 256×144 canvas from real `nmcli` signal values, with no connecting, monitor mode or password attacks. _(Community tools)_
+- [Zero-One](https://github.com/AverageCatUser/zero-one) - Unofficial Flipper One UI runner for the M5Stack CardputerZero, installed as a `.deb` app in the stock launcher: it stops the stock desktop and runs the Flipper One interface on the 320×170 screen, with the CardputerZero keys mapped to Flipper One controls; the status bar and network screens (Wi-Fi scan and connect, Ethernet) work without extra hardware. _(Community tools)_
 
 ---
 
@@ -57,12 +56,12 @@ How the entries split between official Flipper Devices sources, community projec
 | [Boot, kernel, and userspace](#boot-kernel-and-userspace) | 9 | 3 | 0 |
 | [Flipper OS and FlipCTL](#flipper-os-and-flipctl) | 12 | 0 | 0 |
 | [MCU firmware](#mcu-firmware) | 6 | 0 | 0 |
-| [Testing and developer tooling](#testing-and-developer-tooling) | 1 | 1 | 1 |
-| [Community tools](#community-tools) | 0 | 21 | 0 |
+| [Testing and developer tooling](#testing-and-developer-tooling) | 2 | 1 | 1 |
+| [Community tools](#community-tools) | 0 | 22 | 0 |
 | [Adjacent ecosystems](#adjacent-ecosystems) | 3 | 1 | 0 |
 | [Community](#community) | 3 | 0 | 0 |
 | [Articles and announcements](#articles-and-announcements) | 4 | 0 | 0 |
-| **Total** | **63** | **26** | **3** |
+| **Total** | **64** | **27** | **3** |
 
 ## Official resources
 
@@ -166,6 +165,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 - [flipperone-python](https://github.com/flipperdevices/flipperone-python) - Official Python libraries (`pip install flipperone`) for working with a Flipper One from a computer: the MCU's command-line interface, Linux on the main board over SSH, the Debug Probe, and the MCU's (`picotool`) and the CPU's MaskROM (`rockusb`) USB bootloaders.
 - [Archbee starter](https://github.com/Archbee/starter) - Docs are built on Archbee. The official Flipper One developer portal is generated from `flipperone-docs` via Archbee's GitHub integration.
 - [flipperone-profileguard](https://github.com/Avimuller1102/flipperone-profileguard) - Community, hardware-free security tests that run the real `flipper-accountdb.awk` from `flipperos-btrfs-tools` on synthetic scenarios to check how Flipper OS merges `passwd`, `shadow`, `group` and `gshadow` when a profile moves onto a newer build.
+- [flipper-one-mcu-emulator](https://github.com/flipperdevices/flipper-one-mcu-emulator) - Official Flipper Devices fork of the m33mu Cortex-M33 (ARMv8-M) emulator, which runs firmware without hardware from a TUI, the command line or CI, with a GDB server; its default `flipper-one` branch adds RP2350 models for the Flipper One MCU, such as PIO and DMA, I2C, ADC inputs and the 3.5 mm jack, display frames, a USB host model with a CDC ACM console, and a host CPU model acting as the Linux `flipper-one-mcu` driver.
 
 ## Community tools
 
@@ -190,6 +190,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 - [pocketfuzz](https://github.com/interfecto/pocketfuzz) - Network fuzzer for testing your own devices that replays a recorded session (JSON or pcap) with one message changed per case, probes the target and saves the cases before a failure; the Python engine and CLI work, while the Flipper One app has not run on hardware yet.
 - [FlipperOneEmu](https://github.com/KaraZajac/FlipperOneEmu) - Unofficial single QEMU machine that emulates both Flipper One chips to run their unmodified firmware: the RP2350 boot ROM and MCU firmware (screen, buttons, touchpad, LEDs, haptics) alongside the RK3576 running Flipper OS with FlipCTL; sibling of the author's FlipperZeroEmu.
 - [Wi-Fi Analyzer for reComputer RK3576](https://github.com/inteintegrity/rk3576-wifi-analyzer) - Read-only Wi-Fi access-point scanner app (Rust, `flipctl-app` and Slint, ARM64 AppImage) that runs inside the FlipCTL WebUI on a reComputer RK3576: network list, AP details and 2.4 / 5 GHz channel charts on the 256×144 canvas from real `nmcli` signal values, with no connecting, monitor mode or password attacks.
+- [Zero-One](https://github.com/AverageCatUser/zero-one) - Unofficial Flipper One UI runner for the M5Stack CardputerZero, installed as a `.deb` app in the stock launcher: it stops the stock desktop and runs the Flipper One interface on the 320×170 screen, with the CardputerZero keys mapped to Flipper One controls; the status bar and network screens (Wi-Fi scan and connect, Ethernet) work without extra hardware.
 
 ## Adjacent ecosystems
 
