@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-94-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--11--30-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-96-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--01-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,16 +14,15 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-11-24 至 2026-11-30 新增的條目（依 git 紀錄整理）。
+2026-11-25 至 2026-12-01 新增的條目（依 git 紀錄整理）。
 
 - [flipperone-mcu-toolchain](https://github.com/flipperdevices/flipperone-mcu-toolchain) - 官方提供、有版本且經雜湊驗證的工具包，包含建置、燒錄、除錯與檢查 RP2350 MCU 韌體所需的一切（Arm GCC 與 GDB、Pico SDK、picotool 與 pioasm、OpenOCD、CMake、Ninja、附 protobuf 工具的 Python、clang-format 與 clang-tidy），提供 Linux、macOS、Windows 壓縮檔與 Docker 映像。 _(MCU 韌體)_
-- [flipperone-profileguard](https://github.com/Avimuller1102/flipperone-profileguard) - 社群製作、不需硬體的安全測試，以合成情境執行 `flipperos-btrfs-tools` 裡真正的 `flipper-accountdb.awk`，檢查 Flipper OS 把設定檔移到較新版本時如何合併 `passwd`、`shadow`、`group` 與 `gshadow`。 _(測試與開發工具)_
 - [flipper-one-mcu-emulator](https://github.com/flipperdevices/flipper-one-mcu-emulator) - Flipper Devices 官方 fork 的 m33mu Cortex-M33（ARMv8-M）模擬器，不需硬體即可從 TUI、命令列或 CI 執行韌體，並內建 GDB 伺服器；預設的 `flipper-one` 分支加入 Flipper One MCU 用的 RP2350 模型，例如 PIO 與 DMA、I2C、ADC 輸入與 3.5 mm 耳機孔、顯示畫面、附 CDC ACM 主控台的 USB 主機模型，以及扮演 Linux `flipper-one-mcu` 驅動程式的主機 CPU 模型。 _(測試與開發工具)_
-- [FlipperOneISO](https://github.com/Armand220/FlipperOneISO) - 非官方的 Flipper One OS x86_64 可開機 Live ISO（Debian 13），供 VirtualBox 或 VMware 使用，以未修改的官方 `flipperone-linux-build-scripts`、`flipctl-slint` 與 `flipctl-apps` 建置：掌機模式只顯示 FlipCTL，用鍵盤與滑鼠操作；另有 KDE Plasma 桌面模式，Wi-Fi 為模擬。 _(社群工具)_
-- [pocketfuzz](https://github.com/interfecto/pocketfuzz) - 用來測試自己裝置的網路模糊測試工具，重播錄下的連線（JSON 或 pcap），每個案例只改一則訊息，探測目標並保存故障前的案例；Python 引擎與命令列已可使用，Flipper One App 尚未在實機上執行過。 _(社群工具)_
 - [FlipperOneEmu](https://github.com/KaraZajac/FlipperOneEmu) - 非官方的單一 QEMU 機器，同時模擬 Flipper One 的兩顆晶片並執行未經修改的韌體：RP2350 的開機 ROM 與 MCU 韌體（螢幕、按鍵、觸控板、LED、震動），以及執行 Flipper OS 與 FlipCTL 的 RK3576；是作者 FlipperZeroEmu 的姊妹專案。 _(社群工具)_
 - [Wi-Fi Analyzer for reComputer RK3576](https://github.com/inteintegrity/rk3576-wifi-analyzer) - 唯讀的 Wi-Fi 基地台掃描 App（Rust、`flipctl-app` 與 Slint，ARM64 AppImage），在 reComputer RK3576 上的 FlipCTL WebUI 內執行：在 256×144 畫布上以真實的 `nmcli` 訊號值顯示網路清單、基地台詳細資料與 2.4／5 GHz 頻道圖，不連線、不開監聽模式，也不做密碼攻擊。 _(社群工具)_
 - [Zero-One](https://github.com/AverageCatUser/zero-one) - 非官方的 M5Stack CardputerZero 用 Flipper One 介面執行器，以 `.deb` App 安裝在原廠啟動器中：開啟後會停掉原廠桌面，在 320×170 螢幕上執行 Flipper One 介面，並把 CardputerZero 的按鍵對應到 Flipper One 的操作；狀態列與網路畫面（Wi-Fi 掃描與連線、乙太網路）不需額外硬體即可使用。 _(社群工具)_
+- [FlopaLab](https://github.com/aifadetri/FlopaLab) - 非官方、在桌面瀏覽器中執行的 Flipper One 實驗環境：在 Debian ARM64 客體系統裡跑官方 ospack 建置的 FlipCTL，可選擇在虛擬外接螢幕開 KDE Plasma 桌面，拖放測試 ARM64 AppImage 與 Flipper 腳本，具名虛擬磁碟可複製與匯出，並提供隔離的虛擬 Wi-Fi、ETH1 與 USB 乙太網路測試網路；Wi-Fi 為模擬，空中封包擷取仍需實機。 _(社群工具)_
+- [Kali Linux Cyberdeck Edition for CardputerZero](https://github.com/on-my-machine-works/kali-on-cardputerzero) - 非官方的 M5Stack CardputerZero 用 Kali Linux（arm64）映像檔：開機直接進入以 Flipper One `flipctl-slint` 掌機介面為基礎打造的 320×170 Slint 殼層（`czctl`），內建來自 `flipctl-apps` 的 Flipper App Store、8899 埠瀏覽器 Web KVM、Wayland cyberdeck 應用與 USB-C OTG BadUSB 工具，同時保留原廠 M5 啟動器。 _(社群工具)_
 
 ---
 
@@ -57,11 +56,11 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 | [Flipper OS 與 FlipCTL](#flipper-os-與-flipctl) | 12 | 0 | 0 |
 | [MCU 韌體](#mcu-韌體) | 6 | 0 | 0 |
 | [測試與開發工具](#測試與開發工具) | 2 | 1 | 1 |
-| [社群工具](#社群工具) | 0 | 22 | 0 |
+| [社群工具](#社群工具) | 0 | 24 | 0 |
 | [相關生態系](#相關生態系) | 3 | 1 | 0 |
 | [社群](#社群) | 3 | 0 | 0 |
 | [文章與公告](#文章與公告) | 4 | 0 | 0 |
-| **合計** | **64** | **27** | **3** |
+| **合計** | **64** | **29** | **3** |
 
 ## 官方資源
 
@@ -191,6 +190,8 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [FlipperOneEmu](https://github.com/KaraZajac/FlipperOneEmu) - 非官方的單一 QEMU 機器，同時模擬 Flipper One 的兩顆晶片並執行未經修改的韌體：RP2350 的開機 ROM 與 MCU 韌體（螢幕、按鍵、觸控板、LED、震動），以及執行 Flipper OS 與 FlipCTL 的 RK3576；是作者 FlipperZeroEmu 的姊妹專案。
 - [Wi-Fi Analyzer for reComputer RK3576](https://github.com/inteintegrity/rk3576-wifi-analyzer) - 唯讀的 Wi-Fi 基地台掃描 App（Rust、`flipctl-app` 與 Slint，ARM64 AppImage），在 reComputer RK3576 上的 FlipCTL WebUI 內執行：在 256×144 畫布上以真實的 `nmcli` 訊號值顯示網路清單、基地台詳細資料與 2.4／5 GHz 頻道圖，不連線、不開監聽模式，也不做密碼攻擊。
 - [Zero-One](https://github.com/AverageCatUser/zero-one) - 非官方的 M5Stack CardputerZero 用 Flipper One 介面執行器，以 `.deb` App 安裝在原廠啟動器中：開啟後會停掉原廠桌面，在 320×170 螢幕上執行 Flipper One 介面，並把 CardputerZero 的按鍵對應到 Flipper One 的操作；狀態列與網路畫面（Wi-Fi 掃描與連線、乙太網路）不需額外硬體即可使用。
+- [FlopaLab](https://github.com/aifadetri/FlopaLab) - 非官方、在桌面瀏覽器中執行的 Flipper One 實驗環境：在 Debian ARM64 客體系統裡跑官方 ospack 建置的 FlipCTL，可選擇在虛擬外接螢幕開 KDE Plasma 桌面，拖放測試 ARM64 AppImage 與 Flipper 腳本，具名虛擬磁碟可複製與匯出，並提供隔離的虛擬 Wi-Fi、ETH1 與 USB 乙太網路測試網路；Wi-Fi 為模擬，空中封包擷取仍需實機。
+- [Kali Linux Cyberdeck Edition for CardputerZero](https://github.com/on-my-machine-works/kali-on-cardputerzero) - 非官方的 M5Stack CardputerZero 用 Kali Linux（arm64）映像檔：開機直接進入以 Flipper One `flipctl-slint` 掌機介面為基礎打造的 320×170 Slint 殼層（`czctl`），內建來自 `flipctl-apps` 的 Flipper App Store、8899 埠瀏覽器 Web KVM、Wayland cyberdeck 應用與 USB-C OTG BadUSB 工具，同時保留原廠 M5 啟動器。
 
 ## 相關生態系
 
