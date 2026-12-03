@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-98-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--02-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-99-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--03-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,11 +14,11 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-11-26 至 2026-12-02 新增的條目（依 git 紀錄整理）。
+2026-11-27 至 2026-12-03 新增的條目（依 git 紀錄整理）。
 
+- [BirriaSDR (Flipper One build)](https://github.com/flipperdevices/BirriaSDR) - Flipper Devices 的 BirriaSDR 分支：BirriaSDR 把 MT7921 Wi-Fi 晶片變成實驗性、僅接收的 SDR（最高 80 MSps 的 14 位元 I/Q，提供類似 librtlsdr 的 C 函式庫與 SoapySDR 模組）；其 `flipper-devel` 分支加入針對 Flipper One 內建 MT7921 的指南與安裝腳本，並提供 `flipperone-wifi-sdr-arm64` 發行版建置；SDR 佔用晶片期間 Wi-Fi 與藍牙會關閉。 _(開機、核心與使用者空間)_
 - [flipper-one-mcu-emulator](https://github.com/flipperdevices/flipper-one-mcu-emulator) - Flipper Devices 官方 fork 的 m33mu Cortex-M33（ARMv8-M）模擬器，不需硬體即可從 TUI、命令列或 CI 執行韌體，並內建 GDB 伺服器；預設的 `flipper-one` 分支加入 Flipper One MCU 用的 RP2350 模型，例如 PIO 與 DMA、I2C、ADC 輸入與 3.5 mm 耳機孔、顯示畫面、附 CDC ACM 主控台的 USB 主機模型，以及扮演 Linux `flipper-one-mcu` 驅動程式的主機 CPU 模型。 _(測試與開發工具)_
 - [Flipper OpenOCD](https://github.com/flipperdevices/openocd) - Flipper Devices 官方的 OpenOCD 建置（`flipper` 分支）：以主線為基礎，加入 Cortex-M33 的 FreeRTOS 執行緒支援，並修正 gdb 探測快閃記憶體後 RP2350 韌體出錯的問題，已在 Flipper One 上以 CMSIS-DAP 探針驗證；提供五個平台的發行版，也是 `flipperone-mcu-toolchain` 內附的 OpenOCD。 _(測試與開發工具)_
-- [Wi-Fi Analyzer for reComputer RK3576](https://github.com/inteintegrity/rk3576-wifi-analyzer) - 唯讀的 Wi-Fi 基地台掃描 App（Rust、`flipctl-app` 與 Slint，ARM64 AppImage），在 reComputer RK3576 上的 FlipCTL WebUI 內執行：在 256×144 畫布上以真實的 `nmcli` 訊號值顯示網路清單、基地台詳細資料與 2.4／5 GHz 頻道圖，不連線、不開監聽模式，也不做密碼攻擊。 _(社群工具)_
 - [Zero-One](https://github.com/AverageCatUser/zero-one) - 非官方的 M5Stack CardputerZero 用 Flipper One 介面執行器，以 `.deb` App 安裝在原廠啟動器中：開啟後會停掉原廠桌面，在 320×170 螢幕上執行 Flipper One 介面，並把 CardputerZero 的按鍵對應到 Flipper One 的操作；狀態列與網路畫面（Wi-Fi 掃描與連線、乙太網路）不需額外硬體即可使用。 _(社群工具)_
 - [FlopaLab](https://github.com/aifadetri/FlopaLab) - 非官方、在桌面瀏覽器中執行的 Flipper One 實驗環境：在 Debian ARM64 客體系統裡跑官方 ospack 建置的 FlipCTL，可選擇在虛擬外接螢幕開 KDE Plasma 桌面，拖放測試 ARM64 AppImage 與 Flipper 腳本，具名虛擬磁碟可複製與匯出，並提供隔離的虛擬 Wi-Fi、ETH1 與 USB 乙太網路測試網路；Wi-Fi 為模擬，空中封包擷取仍需實機。 _(社群工具)_
 - [Kali Linux Cyberdeck Edition for CardputerZero](https://github.com/on-my-machine-works/kali-on-cardputerzero) - 非官方的 M5Stack CardputerZero 用 Kali Linux（arm64）映像檔：開機直接進入以 Flipper One `flipctl-slint` 掌機介面為基礎打造的 320×170 Slint 殼層（`czctl`），內建來自 `flipctl-apps` 的 Flipper App Store、8899 埠瀏覽器 Web KVM、Wayland cyberdeck 應用與 USB-C OTG BadUSB 工具，同時保留原廠 M5 啟動器。 _(社群工具)_
@@ -51,16 +51,16 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 |---|---:|---:|---:|
 | [官方資源](#官方資源) | 9 | 0 | 0 |
 | [子專案](#子專案) | 7 | 0 | 0 |
-| [硬體](#硬體) | 8 | 0 | 2 |
-| [開機、核心與使用者空間](#開機核心與使用者空間) | 9 | 3 | 0 |
+| [硬體](#硬體) | 9 | 0 | 2 |
+| [開機、核心與使用者空間](#開機核心與使用者空間) | 10 | 3 | 0 |
 | [Flipper OS 與 FlipCTL](#flipper-os-與-flipctl) | 12 | 0 | 0 |
 | [MCU 韌體](#mcu-韌體) | 6 | 0 | 0 |
-| [測試與開發工具](#測試與開發工具) | 4 | 1 | 1 |
+| [測試與開發工具](#測試與開發工具) | 3 | 1 | 1 |
 | [社群工具](#社群工具) | 0 | 25 | 0 |
 | [相關生態系](#相關生態系) | 3 | 1 | 0 |
 | [社群](#社群) | 3 | 0 | 0 |
 | [文章與公告](#文章與公告) | 4 | 0 | 0 |
-| **合計** | **65** | **30** | **3** |
+| **合計** | **66** | **30** | **3** |
 
 ## 官方資源
 
@@ -123,6 +123,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [Flipper One Linux kernel fork](https://github.com/flipperdevices/flipper-linux-kernel) - 在主線之上加入 Flipper 專屬修補。
 - [Flipper One U-Boot fork](https://github.com/flipperdevices/u-boot) - 追隨主線 U-Boot，並加入 Flipper 專屬的板級支援。
 - [uMTP-Responder fork](https://github.com/flipperdevices/uMTP-Responder) - Flipper 分支的 USB MTP 回應常駐程式；`flipper-devel` 分支加入電量、裝置類型與 SuperSpeed 描述元等修改，Flipper One 建置腳本與 Flipper OS 復原映像都設定了 `umtprd`。
+- [BirriaSDR (Flipper One build)](https://github.com/flipperdevices/BirriaSDR) - Flipper Devices 的 BirriaSDR 分支：BirriaSDR 把 MT7921 Wi-Fi 晶片變成實驗性、僅接收的 SDR（最高 80 MSps 的 14 位元 I/Q，提供類似 librtlsdr 的 C 函式庫與 SoapySDR 模組）；其 `flipper-devel` 分支加入針對 Flipper One 內建 MT7921 的指南與安裝腳本，並提供 `flipperone-wifi-sdr-arm64` 發行版建置；SDR 佔用晶片期間 Wi-Fi 與藍牙會關閉。
 - [How to build the Linux image](https://docs.flipper.net/one/cpu-software/how-to-build-linux-image)
 - [How to install a Linux image](https://docs.flipper.net/one/cpu-software/how-to-install-linux-image) - 用裝置上的安裝程式或手動燒錄，把 Flipper OS 裝到 microSD 或 UFS。
 - [Supported boards](https://docs.flipper.net/one/cpu-software/supported-boards) - 可執行官方 Flipper OS 映像的 RK3576 開發板，附 target 名稱、開機優先順序和 MaskROM 操作說明。
