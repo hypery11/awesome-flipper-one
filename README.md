@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-99-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--03-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-100-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--07-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -14,15 +14,14 @@ This list tracks what's currently public, what's being worked on, and where to p
 
 ## New this week
 
-Added between 2026-11-27 and 2026-12-03 (derived from git history).
+Added between 2026-12-01 and 2026-12-07 (derived from git history).
 
-- [BirriaSDR (Flipper One build)](https://github.com/flipperdevices/BirriaSDR) - Flipper Devices fork of BirriaSDR, which turns an MT7921 Wi-Fi chip into an experimental receive-only SDR (14-bit I/Q up to 80 MSps, librtlsdr-style C library plus a SoapySDR module); its `flipper-devel` branch adds a Flipper One guide and install script for the onboard MT7921, with `flipperone-wifi-sdr-arm64` release builds; Wi-Fi and Bluetooth are off while the SDR holds the chip. _(Boot, kernel, and userspace)_
-- [flipper-one-mcu-emulator](https://github.com/flipperdevices/flipper-one-mcu-emulator) - Official Flipper Devices fork of the m33mu Cortex-M33 (ARMv8-M) emulator, which runs firmware without hardware from a TUI, the command line or CI, with a GDB server; its default `flipper-one` branch adds RP2350 models for the Flipper One MCU, such as PIO and DMA, I2C, ADC inputs and the 3.5 mm jack, display frames, a USB host model with a CDC ACM console, and a host CPU model acting as the Linux `flipper-one-mcu` driver. _(Testing and developer tooling)_
-- [Flipper OpenOCD](https://github.com/flipperdevices/openocd) - Official Flipper Devices build of OpenOCD (`flipper` branch): mainline plus FreeRTOS thread support on Cortex-M33 and a fix that keeps RP2350 firmware from faulting after gdb probes the flash, checked on Flipper One with a CMSIS-DAP probe; release builds for five platforms, and the OpenOCD shipped in `flipperone-mcu-toolchain`. _(Testing and developer tooling)_
-- [Zero-One](https://github.com/AverageCatUser/zero-one) - Unofficial Flipper One UI runner for the M5Stack CardputerZero, installed as a `.deb` app in the stock launcher: it stops the stock desktop and runs the Flipper One interface on the 320×170 screen, with the CardputerZero keys mapped to Flipper One controls; the status bar and network screens (Wi-Fi scan and connect, Ethernet) work without extra hardware. _(Community tools)_
-- [FlopaLab](https://github.com/aifadetri/FlopaLab) - Unofficial Flipper One lab that runs in a desktop browser: FlipCTL from an official ospack build in a Debian ARM64 guest, an optional KDE Plasma desktop on a virtual external display, drag-and-drop testing of ARM64 AppImages and Flipper scripts, named virtual disks you can clone and export, and isolated virtual Wi-Fi, ETH1 and USB Ethernet test networks; Wi-Fi is modelled, so over-the-air capture still needs hardware. _(Community tools)_
-- [Kali Linux Cyberdeck Edition for CardputerZero](https://github.com/on-my-machine-works/kali-on-cardputerzero) - Unofficial Kali Linux (arm64) image for the M5Stack CardputerZero that boots into a 320×170 Slint shell (`czctl`) built on Flipper One's `flipctl-slint` handheld UI foundation, with the Flipper App Store from `flipctl-apps`, a browser Web KVM on port 8899, Wayland cyberdeck apps and USB-C OTG BadUSB tools, while keeping the stock M5 launcher. _(Community tools)_
-- [POMEGRANATE](https://github.com/KaraZajac/POMEGRANATE) - Unofficial, clean-room (BSD-3-Clause) Wi-Fi security platform built for the Flipper One on Linux's own wireless stack (nl80211/mac80211, `hostapd`, `wpa_supplicant`): reconnaissance, rogue-access-point and client attacks plus detection of all of them, run from the device's screen or a web UI, with each interface (5G modem, two Ethernet ports, Wi-Fi) given a role per engagement. _(Community tools)_
+- [BirriaSDR (Flipper One build)](https://github.com/flipperdevices/BirriaSDR) - Flipper Devices fork of BirriaSDR, which turns an MT7921 Wi-Fi chip into an experimental receive-only SDR (14-bit I/Q up to 80 MSps, librtlsdr-style C library plus a SoapySDR module); its `flipper-devel` branch adds a Flipper One guide and install script for the onboard MT7921, with `flipperone-wifi-sdr-arm64` release builds; Wi-Fi and Bluetooth are off while the SDR holds the chip.
+- [Flipper OpenOCD](https://github.com/flipperdevices/openocd) - Official Flipper Devices build of OpenOCD (`flipper` branch): mainline plus FreeRTOS thread support on Cortex-M33 and a fix that keeps RP2350 firmware from faulting after gdb probes the flash, checked on Flipper One with a CMSIS-DAP probe; release builds for five platforms, and the OpenOCD shipped in `flipperone-mcu-toolchain`.
+- [FlopaLab](https://github.com/aifadetri/FlopaLab) - Unofficial Flipper One lab that runs in a desktop browser: FlipCTL from an official ospack build in a Debian ARM64 guest, an optional KDE Plasma desktop on a virtual external display, drag-and-drop testing of ARM64 AppImages and Flipper scripts, named virtual disks you can clone and export, and isolated virtual Wi-Fi, ETH1 and USB Ethernet test networks; Wi-Fi is modelled, so over-the-air capture still needs hardware.
+- [Kali Linux Cyberdeck Edition for CardputerZero](https://github.com/on-my-machine-works/kali-on-cardputerzero) - Unofficial Kali Linux (arm64) image for the M5Stack CardputerZero that boots into a 320×170 Slint shell (`czctl`) built on Flipper One's `flipctl-slint` handheld UI foundation, with the Flipper App Store from `flipctl-apps`, a browser Web KVM on port 8899, Wayland cyberdeck apps and USB-C OTG BadUSB tools, while keeping the stock M5 launcher.
+- [POMEGRANATE](https://github.com/KaraZajac/POMEGRANATE) - Unofficial, clean-room (BSD-3-Clause) Wi-Fi security platform built for the Flipper One on Linux's own wireless stack (nl80211/mac80211, `hostapd`, `wpa_supplicant`): reconnaissance, rogue-access-point and client attacks plus detection of all of them, run from the device's screen or a web UI, with each interface (5G modem, two Ethernet ports, Wi-Fi) given a role per engagement.
+- [Flipper Devices Drops the Flipper One's RAM to 4GB — But Offers Paid Upgrades to Kickstarter Backers](https://www.hackster.io/news/flipper-devices-drops-the-flipper-one-s-ram-to-4gb-but-offers-paid-upgrades-to-kickstarter-backers-c247b95fd95a) (December 2026) - Hackster.io report on the Kickstarter campaign update that finalized memory and storage: the base Flipper One ships with 4 GB LPDDR5 RAM and 64 GB UFS instead of the preliminary 8 GB, with paid upgrades to 8 GB (+$99) or 16 GB RAM and 128 GB UFS (+$349) likely exclusive to the campaign, plus Flipper's RAM-use figures for routing, SDR and desktop use.
 
 ---
 
@@ -59,8 +58,8 @@ How the entries split between official Flipper Devices sources, community projec
 | [Community tools](#community-tools) | 0 | 25 | 0 |
 | [Adjacent ecosystems](#adjacent-ecosystems) | 3 | 1 | 0 |
 | [Community](#community) | 3 | 0 | 0 |
-| [Articles and announcements](#articles-and-announcements) | 4 | 0 | 0 |
-| **Total** | **66** | **30** | **3** |
+| [Articles and announcements](#articles-and-announcements) | 4 | 0 | 1 |
+| **Total** | **66** | **30** | **4** |
 
 ## Official resources
 
@@ -213,6 +212,7 @@ The following aren't Flipper One specifically but are part of the wider Flipper 
 
 ## Articles and announcements
 
+- [Flipper Devices Drops the Flipper One's RAM to 4GB — But Offers Paid Upgrades to Kickstarter Backers](https://www.hackster.io/news/flipper-devices-drops-the-flipper-one-s-ram-to-4gb-but-offers-paid-upgrades-to-kickstarter-backers-c247b95fd95a) (December 2026) - Hackster.io report on the Kickstarter campaign update that finalized memory and storage: the base Flipper One ships with 4 GB LPDDR5 RAM and 64 GB UFS instead of the preliminary 8 GB, with paid upgrades to 8 GB (+$99) or 16 GB RAM and 128 GB UFS (+$349) likely exclusive to the campaign, plus Flipper's RAM-use figures for routing, SDR and desktop use.
 - [Dev Log #11: Making Flipper One truly portable](https://docs.flipper.net/one/dev-log/11) (October 2026) - Power measurements: 0.96 W with Linux running and up to 24 hours on the 24 Wh battery, compared with a Raspberry Pi 5B.
 - [Flipper OS — the operating system for Flipper One](https://blog.flipper.net/flipper-os-the-operating-system-for-flipper-one/) (August 2026) - Flipper OS as a layer on top of Debian that switches between preconfigured system profiles.
 - [FlipCTL — Our GUI Framework for Embedded Linux Systems](https://blog.flipper.net/flipctl-our-gui-framework-for-embedded-linux-systems/) (June 2026) - Why Flipper One needs a built-in UI and how FlipCTL works.
