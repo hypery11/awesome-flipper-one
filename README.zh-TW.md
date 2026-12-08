@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-100-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--07-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-102-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--08-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,14 +14,14 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-12-01 至 2026-12-07 新增的條目（依 git 紀錄整理）。
+2026-12-02 至 2026-12-08 新增的條目（依 git 紀錄整理）。
 
 - [BirriaSDR (Flipper One build)](https://github.com/flipperdevices/BirriaSDR) - Flipper Devices 的 BirriaSDR 分支：BirriaSDR 把 MT7921 Wi-Fi 晶片變成實驗性、僅接收的 SDR（最高 80 MSps 的 14 位元 I/Q，提供類似 librtlsdr 的 C 函式庫與 SoapySDR 模組）；其 `flipper-devel` 分支加入針對 Flipper One 內建 MT7921 的指南與安裝腳本，並提供 `flipperone-wifi-sdr-arm64` 發行版建置；SDR 佔用晶片期間 Wi-Fi 與藍牙會關閉。
 - [Flipper OpenOCD](https://github.com/flipperdevices/openocd) - Flipper Devices 官方的 OpenOCD 建置（`flipper` 分支）：以主線為基礎，加入 Cortex-M33 的 FreeRTOS 執行緒支援，並修正 gdb 探測快閃記憶體後 RP2350 韌體出錯的問題，已在 Flipper One 上以 CMSIS-DAP 探針驗證；提供五個平台的發行版，也是 `flipperone-mcu-toolchain` 內附的 OpenOCD。
-- [FlopaLab](https://github.com/aifadetri/FlopaLab) - 非官方、在桌面瀏覽器中執行的 Flipper One 實驗環境：在 Debian ARM64 客體系統裡跑官方 ospack 建置的 FlipCTL，可選擇在虛擬外接螢幕開 KDE Plasma 桌面，拖放測試 ARM64 AppImage 與 Flipper 腳本，具名虛擬磁碟可複製與匯出，並提供隔離的虛擬 Wi-Fi、ETH1 與 USB 乙太網路測試網路；Wi-Fi 為模擬，空中封包擷取仍需實機。
-- [Kali Linux Cyberdeck Edition for CardputerZero](https://github.com/on-my-machine-works/kali-on-cardputerzero) - 非官方的 M5Stack CardputerZero 用 Kali Linux（arm64）映像檔：開機直接進入以 Flipper One `flipctl-slint` 掌機介面為基礎打造的 320×170 Slint 殼層（`czctl`），內建來自 `flipctl-apps` 的 Flipper App Store、8899 埠瀏覽器 Web KVM、Wayland cyberdeck 應用與 USB-C OTG BadUSB 工具，同時保留原廠 M5 啟動器。
+- [Flipper One Field Validation Toolkit](https://github.com/cyxmedia/flipper-one-field-validation-toolkit) - 社群製作的非官方 MIT 授權 Python 腳本（README 有英文與西班牙文），用來檢查 Flipper One（RK3576／RP2350B）：`/proc/net` 隔離與亂數產生器健康檢查（NIST SP 800-90B）、預定 nftables 橋接或通道規則的靜態檢查、MCU 時序樣本的 Welch t 檢定、流量分流排查，以及以量化 MobileNet V1 比對 CPU 與 Mesa Teflon/Rocket NPU 的回歸測試；附不需硬體的示範與 SHA-256 雜湊鏈報告。
 - [POMEGRANATE](https://github.com/KaraZajac/POMEGRANATE) - 非官方、clean-room 實作（BSD-3-Clause）的 Wi-Fi 資安平台，專為 Flipper One 打造，建立在 Linux 原生無線堆疊（nl80211／mac80211、`hostapd`、`wpa_supplicant`）上：偵察、偽冒基地台與用戶端攻擊，以及對這些攻擊的偵測，可從裝置螢幕或網頁介面操作，並依每次任務為各介面（5G 數據機、兩個乙太網路埠、Wi-Fi）指派角色。
 - [Flipper Devices Drops the Flipper One's RAM to 4GB — But Offers Paid Upgrades to Kickstarter Backers](https://www.hackster.io/news/flipper-devices-drops-the-flipper-one-s-ram-to-4gb-but-offers-paid-upgrades-to-kickstarter-backers-c247b95fd95a)（2026 年 12 月） - Hackster.io 報導 Kickstarter 募資更新中定案的記憶體與儲存規格：基本款 Flipper One 改為 4 GB LPDDR5 RAM 與 64 GB UFS，而非先前暫定的 8 GB；可付費升級為 8 GB（加 99 美元）或 16 GB RAM 加 128 GB UFS（加 349 美元），升級選項大概只在募資期間提供；並附 Flipper 公布的路由、SDR 與桌面使用時的記憶體用量。
+- [Flipper One raises millions on Kickstarter: What does this $399 Linux gadget actually do?](https://thegadgetflow.com/blog/flipper-one-raises-millions-on-kickstarter/)（2026 年 12 月） - Gadget Flow 對 Kickstarter 募資的解說文：三大用途（以兩個 Gigabit 埠與 Wi-Fi 監聽模式做串接式網路監看、旅行路由器與 VPN 閘道、隨身網路測試）、主要規格（包括基本款改為 4 GB RAM + 64 GB 與付費升級）、模組組合價格、與 Flipper Zero 的差異，以及 2026 年 12 月 17 日截止與 2027 年 7 月預定出貨時間。
 
 ---
 
@@ -54,12 +54,12 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 | [開機、核心與使用者空間](#開機核心與使用者空間) | 10 | 3 | 0 |
 | [Flipper OS 與 FlipCTL](#flipper-os-與-flipctl) | 12 | 0 | 0 |
 | [MCU 韌體](#mcu-韌體) | 6 | 0 | 0 |
-| [測試與開發工具](#測試與開發工具) | 3 | 1 | 1 |
+| [測試與開發工具](#測試與開發工具) | 3 | 2 | 1 |
 | [社群工具](#社群工具) | 0 | 25 | 0 |
 | [相關生態系](#相關生態系) | 3 | 1 | 0 |
 | [社群](#社群) | 3 | 0 | 0 |
-| [文章與公告](#文章與公告) | 4 | 0 | 1 |
-| **合計** | **66** | **30** | **4** |
+| [文章與公告](#文章與公告) | 4 | 0 | 2 |
+| **合計** | **66** | **31** | **5** |
 
 ## 官方資源
 
@@ -166,6 +166,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [flipperone-profileguard](https://github.com/Avimuller1102/flipperone-profileguard) - 社群製作、不需硬體的安全測試，以合成情境執行 `flipperos-btrfs-tools` 裡真正的 `flipper-accountdb.awk`，檢查 Flipper OS 把設定檔移到較新版本時如何合併 `passwd`、`shadow`、`group` 與 `gshadow`。
 - [flipper-one-mcu-emulator](https://github.com/flipperdevices/flipper-one-mcu-emulator) - Flipper Devices 官方 fork 的 m33mu Cortex-M33（ARMv8-M）模擬器，不需硬體即可從 TUI、命令列或 CI 執行韌體，並內建 GDB 伺服器；預設的 `flipper-one` 分支加入 Flipper One MCU 用的 RP2350 模型，例如 PIO 與 DMA、I2C、ADC 輸入與 3.5 mm 耳機孔、顯示畫面、附 CDC ACM 主控台的 USB 主機模型，以及扮演 Linux `flipper-one-mcu` 驅動程式的主機 CPU 模型。
 - [Flipper OpenOCD](https://github.com/flipperdevices/openocd) - Flipper Devices 官方的 OpenOCD 建置（`flipper` 分支）：以主線為基礎，加入 Cortex-M33 的 FreeRTOS 執行緒支援，並修正 gdb 探測快閃記憶體後 RP2350 韌體出錯的問題，已在 Flipper One 上以 CMSIS-DAP 探針驗證；提供五個平台的發行版，也是 `flipperone-mcu-toolchain` 內附的 OpenOCD。
+- [Flipper One Field Validation Toolkit](https://github.com/cyxmedia/flipper-one-field-validation-toolkit) - 社群製作的非官方 MIT 授權 Python 腳本（README 有英文與西班牙文），用來檢查 Flipper One（RK3576／RP2350B）：`/proc/net` 隔離與亂數產生器健康檢查（NIST SP 800-90B）、預定 nftables 橋接或通道規則的靜態檢查、MCU 時序樣本的 Welch t 檢定、流量分流排查，以及以量化 MobileNet V1 比對 CPU 與 Mesa Teflon/Rocket NPU 的回歸測試；附不需硬體的示範與 SHA-256 雜湊鏈報告。
 
 ## 社群工具
 
@@ -213,6 +214,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 ## 文章與公告
 
 - [Flipper Devices Drops the Flipper One's RAM to 4GB — But Offers Paid Upgrades to Kickstarter Backers](https://www.hackster.io/news/flipper-devices-drops-the-flipper-one-s-ram-to-4gb-but-offers-paid-upgrades-to-kickstarter-backers-c247b95fd95a)（2026 年 12 月） - Hackster.io 報導 Kickstarter 募資更新中定案的記憶體與儲存規格：基本款 Flipper One 改為 4 GB LPDDR5 RAM 與 64 GB UFS，而非先前暫定的 8 GB；可付費升級為 8 GB（加 99 美元）或 16 GB RAM 加 128 GB UFS（加 349 美元），升級選項大概只在募資期間提供；並附 Flipper 公布的路由、SDR 與桌面使用時的記憶體用量。
+- [Flipper One raises millions on Kickstarter: What does this $399 Linux gadget actually do?](https://thegadgetflow.com/blog/flipper-one-raises-millions-on-kickstarter/)（2026 年 12 月） - Gadget Flow 對 Kickstarter 募資的解說文：三大用途（以兩個 Gigabit 埠與 Wi-Fi 監聽模式做串接式網路監看、旅行路由器與 VPN 閘道、隨身網路測試）、主要規格（包括基本款改為 4 GB RAM + 64 GB 與付費升級）、模組組合價格、與 Flipper Zero 的差異，以及 2026 年 12 月 17 日截止與 2027 年 7 月預定出貨時間。
 - [Dev Log #11：讓 Flipper One 真正可攜](https://docs.flipper.net/one/dev-log/11)（2026 年 10 月） - 耗電實測：執行 Linux 時 0.96 W，24 Wh 電池最長可用 24 小時，並與 Raspberry Pi 5B 比較。
 - [Flipper OS — the operating system for Flipper One](https://blog.flipper.net/flipper-os-the-operating-system-for-flipper-one/)（2026 年 8 月） - Flipper OS 是 Debian 之上的一層，可在預先設定好的系統設定檔之間切換。
 - [FlipCTL — Our GUI Framework for Embedded Linux Systems](https://blog.flipper.net/flipctl-our-gui-framework-for-embedded-linux-systems/)（2026 年 6 月） - 為什麼 Flipper One 需要內建 UI，以及 FlipCTL 的運作方式。
