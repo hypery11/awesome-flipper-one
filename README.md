@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-103-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--09-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-103-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--11-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -14,9 +14,8 @@ This list tracks what's currently public, what's being worked on, and where to p
 
 ## New this week
 
-Added between 2026-12-03 and 2026-12-09 (derived from git history).
+Added between 2026-12-05 and 2026-12-11 (derived from git history).
 
-- [BirriaSDR (Flipper One build)](https://github.com/flipperdevices/BirriaSDR) - Flipper Devices fork of BirriaSDR, which turns an MT7921 Wi-Fi chip into an experimental receive-only SDR (14-bit I/Q up to 80 MSps, librtlsdr-style C library plus a SoapySDR module); its `flipper-devel` branch adds a Flipper One guide and install script for the onboard MT7921, with `flipperone-wifi-sdr-arm64` release builds; Wi-Fi and Bluetooth are off while the SDR holds the chip.
 - [Flipper One Field Validation Toolkit](https://github.com/cyxmedia/flipper-one-field-validation-toolkit) - Community, unofficial MIT Python scripts (README in English and Spanish) for checking a Flipper One (RK3576 / RP2350B): a `/proc/net` isolation and RNG health screen (NIST SP 800-90B), static checks of planned nftables bridge or tunnel rulesets, Welch t-test timing analysis of MCU samples, flow triage, and a CPU vs Mesa Teflon/Rocket NPU regression on a quantized MobileNet V1; ships hardware-free demos and SHA-256 hash-chained reports.
 - [qFlipper Hub](https://github.com/ANTONiO-eagle/qflipper-hub) - Unofficial development-preview companion app (Rust, Linux ARM64, GPL-3.0-or-later OR MIT) that runs on the Flipper One and manages a connected Flipper Zero from the One's own screen and buttons: mirror and control the Zero's screen, browse its files and apps, check the connection and back up files to the One, and an experimental Zero firmware update menu; the panel, buttons, USB/BLE and use with a real Zero are still unverified on hardware, and it is not a FlipCTL plug-in.
 - [Flipper Devices Drops the Flipper One's RAM to 4GB — But Offers Paid Upgrades to Kickstarter Backers](https://www.hackster.io/news/flipper-devices-drops-the-flipper-one-s-ram-to-4gb-but-offers-paid-upgrades-to-kickstarter-backers-c247b95fd95a) (December 2026) - Hackster.io report on the Kickstarter campaign update that finalized memory and storage: the base Flipper One ships with 4 GB LPDDR5 RAM and 64 GB UFS instead of the preliminary 8 GB, with paid upgrades to 8 GB (+$99) or 16 GB RAM and 128 GB UFS (+$349) likely exclusive to the campaign, plus Flipper's RAM-use figures for routing, SDR and desktop use.

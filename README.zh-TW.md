@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-103-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--09-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-103-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--11-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,9 +14,8 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-12-03 至 2026-12-09 新增的條目（依 git 紀錄整理）。
+2026-12-05 至 2026-12-11 新增的條目（依 git 紀錄整理）。
 
-- [BirriaSDR (Flipper One build)](https://github.com/flipperdevices/BirriaSDR) - Flipper Devices 的 BirriaSDR 分支：BirriaSDR 把 MT7921 Wi-Fi 晶片變成實驗性、僅接收的 SDR（最高 80 MSps 的 14 位元 I/Q，提供類似 librtlsdr 的 C 函式庫與 SoapySDR 模組）；其 `flipper-devel` 分支加入針對 Flipper One 內建 MT7921 的指南與安裝腳本，並提供 `flipperone-wifi-sdr-arm64` 發行版建置；SDR 佔用晶片期間 Wi-Fi 與藍牙會關閉。
 - [Flipper One Field Validation Toolkit](https://github.com/cyxmedia/flipper-one-field-validation-toolkit) - 社群製作的非官方 MIT 授權 Python 腳本（README 有英文與西班牙文），用來檢查 Flipper One（RK3576／RP2350B）：`/proc/net` 隔離與亂數產生器健康檢查（NIST SP 800-90B）、預定 nftables 橋接或通道規則的靜態檢查、MCU 時序樣本的 Welch t 檢定、流量分流排查，以及以量化 MobileNet V1 比對 CPU 與 Mesa Teflon/Rocket NPU 的回歸測試；附不需硬體的示範與 SHA-256 雜湊鏈報告。
 - [qFlipper Hub](https://github.com/ANTONiO-eagle/qflipper-hub) - 非官方、開發預覽階段的配套 App（Rust，Linux ARM64，GPL-3.0-or-later 或 MIT），在 Flipper One 上執行，用 One 本身的螢幕與按鍵管理連接的 Flipper Zero：鏡像並操作 Zero 的畫面、瀏覽它的檔案與 App、檢查連線並把檔案備份到 One，以及實驗性的 Zero 韌體更新選單；面板、按鍵、USB／BLE 與實際 Zero 的搭配都還沒在硬體上驗證，也不是 FlipCTL 外掛。
 - [Flipper Devices Drops the Flipper One's RAM to 4GB — But Offers Paid Upgrades to Kickstarter Backers](https://www.hackster.io/news/flipper-devices-drops-the-flipper-one-s-ram-to-4gb-but-offers-paid-upgrades-to-kickstarter-backers-c247b95fd95a)（2026 年 12 月） - Hackster.io 報導 Kickstarter 募資更新中定案的記憶體與儲存規格：基本款 Flipper One 改為 4 GB LPDDR5 RAM 與 64 GB UFS，而非先前暫定的 8 GB；可付費升級為 8 GB（加 99 美元）或 16 GB RAM 加 128 GB UFS（加 349 美元），升級選項大概只在募資期間提供；並附 Flipper 公布的路由、SDR 與桌面使用時的記憶體用量。
