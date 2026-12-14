@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-103-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--11-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-108-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--14-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -14,11 +14,15 @@ This list tracks what's currently public, what's being worked on, and where to p
 
 ## New this week
 
-Added between 2026-12-05 and 2026-12-11 (derived from git history).
+Added between 2026-12-08 and 2026-12-14 (derived from git history).
 
+- [Sending kernel and U-Boot patches](https://docs.flipper.net/one/cpu-software/rk3576-mainlining#sending-kernel-and-u-boot-patches) - Developer-portal guide (added December 2026) to contributing kernel and U-Boot changes: Flipper prefers patches sent to the upstream mailing lists over pull requests to its forks, tested on Flipper One or a supported RK3576 board and prepared and sent with b4, following the Linux and U-Boot submission rules.
 - [Flipper One Field Validation Toolkit](https://github.com/cyxmedia/flipper-one-field-validation-toolkit) - Community, unofficial MIT Python scripts (README in English and Spanish) for checking a Flipper One (RK3576 / RP2350B): a `/proc/net` isolation and RNG health screen (NIST SP 800-90B), static checks of planned nftables bridge or tunnel rulesets, Welch t-test timing analysis of MCU samples, flow triage, and a CPU vs Mesa Teflon/Rocket NPU regression on a quantized MobileNet V1; ships hardware-free demos and SHA-256 hash-chained reports.
 - [qFlipper Hub](https://github.com/ANTONiO-eagle/qflipper-hub) - Unofficial development-preview companion app (Rust, Linux ARM64, GPL-3.0-or-later OR MIT) that runs on the Flipper One and manages a connected Flipper Zero from the One's own screen and buttons: mirror and control the Zero's screen, browse its files and apps, check the connection and back up files to the One, and an experimental Zero firmware update menu; the panel, buttons, USB/BLE and use with a real Zero are still unverified on hardware, and it is not a FlipCTL plug-in.
-- [Flipper Devices Drops the Flipper One's RAM to 4GB — But Offers Paid Upgrades to Kickstarter Backers](https://www.hackster.io/news/flipper-devices-drops-the-flipper-one-s-ram-to-4gb-but-offers-paid-upgrades-to-kickstarter-backers-c247b95fd95a) (December 2026) - Hackster.io report on the Kickstarter campaign update that finalized memory and storage: the base Flipper One ships with 4 GB LPDDR5 RAM and 64 GB UFS instead of the preliminary 8 GB, with paid upgrades to 8 GB (+$99) or 16 GB RAM and 128 GB UFS (+$349) likely exclusive to the campaign, plus Flipper's RAM-use figures for routing, SDR and desktop use.
+- [Flipper PS1](https://github.com/0xMartin/flipper-ps1-emulator) - Unofficial PlayStation 1 game library and emulator frontend (Rust, MIT) for Flipper One, built on the PCSX-ReARMed libretro core (core, BIOS and games supplied separately): controls, display options, per-game saves, and casting gameplay to a TV or browser over WebRTC or WebSocket while the One shows controller diagnostics; so far tested only in the Docker-based preview, not on hardware.
+- [Holding Pattern](https://github.com/b38tn1k/holding-pattern) - Standalone generative music and live-performance app (Rust, GPL-3.0) for Flipper One, with a gestural interface inspired by Propellerhead's Figure, a Rust port of the Plaits synth voice and generative algorithms from the Hemisphere Suite; not yet tested on hardware.
+- [Flipper One Explorer](https://github.com/delovoyhomie/flipper-one-explorer) - Browser 3D model of Flipper One that you can take apart, rotating the boards and clicking chips, ports and connectors to see their specs; the enclosure uses Flipper's B.1 CAD files, while internal parts and their positions are approximate.
+- [tsflipper](https://github.com/hiimtmac/tsflipper) - Prototype Tailscale app (Rust/Slint, MIT) for Flipper One that shows the system tailscaled's status and toggles a few preferences (Tailscale DNS, subnet routes, running as an exit node, LAN access) through its LocalAPI, with QR-code sign-in and a one-time setup step that installs tailscaled from Tailscale's apt repository.
 - [Flipper One raises millions on Kickstarter: What does this $399 Linux gadget actually do?](https://thegadgetflow.com/blog/flipper-one-raises-millions-on-kickstarter/) (December 2026) - Gadget Flow explainer on the Kickstarter campaign: the three main uses (inline network monitoring with the two Gigabit ports and Wi-Fi monitor mode, travel router and VPN gateway, portable network testing), the main specs including the cut to 4 GB RAM + 64 GB base with paid upgrades, module bundle prices, how it differs from Flipper Zero, and the December 17, 2026 deadline and July 2027 target ship date.
 
 ---
@@ -49,15 +53,15 @@ How the entries split between official Flipper Devices sources, community projec
 | [Official resources](#official-resources) | 9 | 0 | 0 |
 | [Sub-projects](#sub-projects) | 7 | 0 | 0 |
 | [Hardware](#hardware) | 9 | 0 | 2 |
-| [Boot, kernel, and userspace](#boot-kernel-and-userspace) | 10 | 3 | 0 |
+| [Boot, kernel, and userspace](#boot-kernel-and-userspace) | 11 | 3 | 0 |
 | [Flipper OS and FlipCTL](#flipper-os-and-flipctl) | 12 | 0 | 0 |
 | [MCU firmware](#mcu-firmware) | 6 | 0 | 0 |
 | [Testing and developer tooling](#testing-and-developer-tooling) | 3 | 2 | 1 |
-| [Community tools](#community-tools) | 0 | 26 | 0 |
+| [Community tools](#community-tools) | 0 | 30 | 0 |
 | [Adjacent ecosystems](#adjacent-ecosystems) | 3 | 1 | 0 |
 | [Community](#community) | 3 | 0 | 0 |
 | [Articles and announcements](#articles-and-announcements) | 4 | 0 | 2 |
-| **Total** | **66** | **32** | **5** |
+| **Total** | **67** | **36** | **5** |
 
 ## Official resources
 
@@ -117,6 +121,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 
 - [RK3576 boot flow](https://docs.flipper.net/one/hardware/rk3576/boot-flow) - On-chip ROM → RKNS → FIT → U-Boot → Linux. Flash offsets and what lives where.
 - [RK3576 mainlining](https://docs.flipper.net/one/cpu-software/rk3576-mainlining) - Why Flipper One targets mainline-first instead of vendor BSP, and what that means for component support.
+- [Sending kernel and U-Boot patches](https://docs.flipper.net/one/cpu-software/rk3576-mainlining#sending-kernel-and-u-boot-patches) - Developer-portal guide (added December 2026) to contributing kernel and U-Boot changes: Flipper prefers patches sent to the upstream mailing lists over pull requests to its forks, tested on Flipper One or a supported RK3576 board and prepared and sent with b4, following the Linux and U-Boot submission rules.
 - [Flipper One Linux kernel fork](https://github.com/flipperdevices/flipper-linux-kernel) - Flipper-specific patches on top of mainline.
 - [Flipper One U-Boot fork](https://github.com/flipperdevices/u-boot) - Tracks mainline U-Boot with Flipper-specific board support.
 - [uMTP-Responder fork](https://github.com/flipperdevices/uMTP-Responder) - Flipper's fork of the USB MTP responder daemon; its `flipper-devel` branch adds battery level, device-type and SuperSpeed descriptor changes, and `umtprd` is configured in the Flipper One build scripts and Flipper OS recovery image.
@@ -125,7 +130,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 - [How to install a Linux image](https://docs.flipper.net/one/cpu-software/how-to-install-linux-image) - Install Flipper OS to microSD or UFS with the on-device installer or by flashing manually.
 - [Supported boards](https://docs.flipper.net/one/cpu-software/supported-boards) - RK3576 boards that run official Flipper OS images, with target names, boot priority, and MaskROM instructions.
 - [Rockchip MaskROM mode](https://docs.flipper.net/one/cpu-software/maskrom-mode) - How the RK3576 picks a boot device and how to flash it over USB.
-- [linux-rk3576-npu](https://github.com/gahingwoo/linux-rk3576-npu) - Community mainline bring-up of the RK3576 NPU (the `rocket` driver and Mesa Teflon work) on a Radxa ROCK 4D, with the companion [charsiu](https://github.com/gahingwoo/charsiu) open LLM runtime; not Flipper-specific, but it targets the same SoC Flipper One runs mainline Linux on.
+- [linux-rockchip-npu (formerly linux-rk3576-npu)](https://github.com/gahingwoo/linux-rockchip-npu) - Community mainline bring-up of the RK3576 NPU (the `rocket` driver and Mesa Teflon work) on a Radxa ROCK 4D, with the companion [charsiu](https://github.com/gahingwoo/charsiu) open LLM runtime; not Flipper-specific, but it targets the same SoC Flipper One runs mainline Linux on.
 - [DshanPi-FlipperOS-linux-scripts](https://github.com/UdalovIvanw/DshanPi-FlipperOS-linux-scripts) - Community helper scripts for running Flipper OS on the 100ASK DshanPi A1 (RK3576): they patch the board DTB and BLS boot entries to fix an xhci kernel panic and eMMC CQE errors, and install Realtek RTL8852CE Wi-Fi firmware into every Flipper OS profile; the companion [U-Boot defconfigs](https://github.com/UdalovIvanw/dshanpi-A1-defconfig) include a Flipper OS variant.
 - [Flipper One Development (Morgoth-Operations)](https://github.com/Morgoth-Operations/Flipper-One-Development) - Community notes, build scripts and changes for running and building Flipper OS on a Banana Pi BPI-M5 Pro (the same hardware as the ArmSoM Sige5, Flipper OS target `sige5`) as a stand-in until Flipper One hardware is available: board bring-up from microSD, a Wi-Fi overlay and a working local image build.
 
@@ -194,6 +199,10 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 - [Kali Linux Cyberdeck Edition for CardputerZero](https://github.com/on-my-machine-works/kali-on-cardputerzero) - Unofficial Kali Linux (arm64) image for the M5Stack CardputerZero that boots into a 320×170 Slint shell (`czctl`) built on Flipper One's `flipctl-slint` handheld UI foundation, with the Flipper App Store from `flipctl-apps`, a browser Web KVM on port 8899, Wayland cyberdeck apps and USB-C OTG BadUSB tools, while keeping the stock M5 launcher.
 - [POMEGRANATE](https://github.com/KaraZajac/POMEGRANATE) - Unofficial, clean-room (BSD-3-Clause) Wi-Fi security platform built for the Flipper One on Linux's own wireless stack (nl80211/mac80211, `hostapd`, `wpa_supplicant`): reconnaissance, rogue-access-point and client attacks plus detection of all of them, run from the device's screen or a web UI, with each interface (5G modem, two Ethernet ports, Wi-Fi) given a role per engagement.
 - [qFlipper Hub](https://github.com/ANTONiO-eagle/qflipper-hub) - Unofficial development-preview companion app (Rust, Linux ARM64, GPL-3.0-or-later OR MIT) that runs on the Flipper One and manages a connected Flipper Zero from the One's own screen and buttons: mirror and control the Zero's screen, browse its files and apps, check the connection and back up files to the One, and an experimental Zero firmware update menu; the panel, buttons, USB/BLE and use with a real Zero are still unverified on hardware, and it is not a FlipCTL plug-in.
+- [Flipper PS1](https://github.com/0xMartin/flipper-ps1-emulator) - Unofficial PlayStation 1 game library and emulator frontend (Rust, MIT) for Flipper One, built on the PCSX-ReARMed libretro core (core, BIOS and games supplied separately): controls, display options, per-game saves, and casting gameplay to a TV or browser over WebRTC or WebSocket while the One shows controller diagnostics; so far tested only in the Docker-based preview, not on hardware.
+- [Holding Pattern](https://github.com/b38tn1k/holding-pattern) - Standalone generative music and live-performance app (Rust, GPL-3.0) for Flipper One, with a gestural interface inspired by Propellerhead's Figure, a Rust port of the Plaits synth voice and generative algorithms from the Hemisphere Suite; not yet tested on hardware.
+- [Flipper One Explorer](https://github.com/delovoyhomie/flipper-one-explorer) - Browser 3D model of Flipper One that you can take apart, rotating the boards and clicking chips, ports and connectors to see their specs; the enclosure uses Flipper's B.1 CAD files, while internal parts and their positions are approximate.
+- [tsflipper](https://github.com/hiimtmac/tsflipper) - Prototype Tailscale app (Rust/Slint, MIT) for Flipper One that shows the system tailscaled's status and toggles a few preferences (Tailscale DNS, subnet routes, running as an exit node, LAN access) through its LocalAPI, with QR-code sign-in and a one-time setup step that installs tailscaled from Tailscale's apt repository.
 
 ## Adjacent ecosystems
 

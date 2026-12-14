@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-103-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--11-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-108-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--14-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,11 +14,15 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-12-05 至 2026-12-11 新增的條目（依 git 紀錄整理）。
+2026-12-08 至 2026-12-14 新增的條目（依 git 紀錄整理）。
 
+- [Sending kernel and U-Boot patches](https://docs.flipper.net/one/cpu-software/rk3576-mainlining#sending-kernel-and-u-boot-patches) - 開發者入口網站的指南（2026 年 12 月新增），說明如何貢獻核心與 U-Boot 修改：Flipper 偏好把修補寄到上游郵件列表，而不是對它的分支開 PR；修補需先在 Flipper One 或支援的 RK3576 開發板上測試，並用 b4 準備與寄送，遵守 Linux 與 U-Boot 的提交規則。
 - [Flipper One Field Validation Toolkit](https://github.com/cyxmedia/flipper-one-field-validation-toolkit) - 社群製作的非官方 MIT 授權 Python 腳本（README 有英文與西班牙文），用來檢查 Flipper One（RK3576／RP2350B）：`/proc/net` 隔離與亂數產生器健康檢查（NIST SP 800-90B）、預定 nftables 橋接或通道規則的靜態檢查、MCU 時序樣本的 Welch t 檢定、流量分流排查，以及以量化 MobileNet V1 比對 CPU 與 Mesa Teflon/Rocket NPU 的回歸測試；附不需硬體的示範與 SHA-256 雜湊鏈報告。
 - [qFlipper Hub](https://github.com/ANTONiO-eagle/qflipper-hub) - 非官方、開發預覽階段的配套 App（Rust，Linux ARM64，GPL-3.0-or-later 或 MIT），在 Flipper One 上執行，用 One 本身的螢幕與按鍵管理連接的 Flipper Zero：鏡像並操作 Zero 的畫面、瀏覽它的檔案與 App、檢查連線並把檔案備份到 One，以及實驗性的 Zero 韌體更新選單；面板、按鍵、USB／BLE 與實際 Zero 的搭配都還沒在硬體上驗證，也不是 FlipCTL 外掛。
-- [Flipper Devices Drops the Flipper One's RAM to 4GB — But Offers Paid Upgrades to Kickstarter Backers](https://www.hackster.io/news/flipper-devices-drops-the-flipper-one-s-ram-to-4gb-but-offers-paid-upgrades-to-kickstarter-backers-c247b95fd95a)（2026 年 12 月） - Hackster.io 報導 Kickstarter 募資更新中定案的記憶體與儲存規格：基本款 Flipper One 改為 4 GB LPDDR5 RAM 與 64 GB UFS，而非先前暫定的 8 GB；可付費升級為 8 GB（加 99 美元）或 16 GB RAM 加 128 GB UFS（加 349 美元），升級選項大概只在募資期間提供；並附 Flipper 公布的路由、SDR 與桌面使用時的記憶體用量。
+- [Flipper PS1](https://github.com/0xMartin/flipper-ps1-emulator) - 非官方的 Flipper One PlayStation 1 遊戲庫與模擬器前端（Rust，MIT），以 PCSX-ReARMed libretro 核心為基礎（核心、BIOS 與遊戲需另外準備）：按鍵設定、顯示選項、每款遊戲各自存檔，並可透過 WebRTC 或 WebSocket 把畫面投到電視或瀏覽器，同時 One 本身顯示控制器診斷；目前只在 Docker 預覽環境測試過，尚未在實機上測試。
+- [Holding Pattern](https://github.com/b38tn1k/holding-pattern) - 給 Flipper One 的獨立生成式音樂與現場演出 App（Rust，GPL-3.0），手勢介面靈感來自 Propellerhead 的 Figure，使用 Plaits 合成音色的 Rust 移植與 Hemisphere Suite 的生成演算法；尚未在實機上測試。
+- [Flipper One Explorer](https://github.com/delovoyhomie/flipper-one-explorer) - 瀏覽器中的 Flipper One 3D 模型，可以拆開、旋轉電路板，點擊晶片、連接埠與連接器查看規格；外殼使用 Flipper 的 B.1 CAD 檔，內部零件與位置為近似值。
+- [tsflipper](https://github.com/hiimtmac/tsflipper) - Flipper One 的 Tailscale App 原型（Rust/Slint，MIT），透過 LocalAPI 顯示系統 tailscaled 的狀態並切換幾項偏好設定（Tailscale DNS、子網路由、作為 exit node、區網存取），提供 QR code 登入，以及從 Tailscale apt 套件庫安裝 tailscaled 的一次性設定步驟。
 - [Flipper One raises millions on Kickstarter: What does this $399 Linux gadget actually do?](https://thegadgetflow.com/blog/flipper-one-raises-millions-on-kickstarter/)（2026 年 12 月） - Gadget Flow 對 Kickstarter 募資的解說文：三大用途（以兩個 Gigabit 埠與 Wi-Fi 監聽模式做串接式網路監看、旅行路由器與 VPN 閘道、隨身網路測試）、主要規格（包括基本款改為 4 GB RAM + 64 GB 與付費升級）、模組組合價格、與 Flipper Zero 的差異，以及 2026 年 12 月 17 日截止與 2027 年 7 月預定出貨時間。
 
 ---
@@ -49,15 +53,15 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 | [官方資源](#官方資源) | 9 | 0 | 0 |
 | [子專案](#子專案) | 7 | 0 | 0 |
 | [硬體](#硬體) | 9 | 0 | 2 |
-| [開機、核心與使用者空間](#開機核心與使用者空間) | 10 | 3 | 0 |
+| [開機、核心與使用者空間](#開機核心與使用者空間) | 11 | 3 | 0 |
 | [Flipper OS 與 FlipCTL](#flipper-os-與-flipctl) | 12 | 0 | 0 |
 | [MCU 韌體](#mcu-韌體) | 6 | 0 | 0 |
 | [測試與開發工具](#測試與開發工具) | 3 | 2 | 1 |
-| [社群工具](#社群工具) | 0 | 26 | 0 |
+| [社群工具](#社群工具) | 0 | 30 | 0 |
 | [相關生態系](#相關生態系) | 3 | 1 | 0 |
 | [社群](#社群) | 3 | 0 | 0 |
 | [文章與公告](#文章與公告) | 4 | 0 | 2 |
-| **合計** | **66** | **32** | **5** |
+| **合計** | **67** | **36** | **5** |
 
 ## 官方資源
 
@@ -117,6 +121,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 - [RK3576 boot flow](https://docs.flipper.net/one/hardware/rk3576/boot-flow) - 晶片內 ROM → RKNS → FIT → U-Boot → Linux，以及 flash 偏移位址和各段內容。
 - [RK3576 mainlining](https://docs.flipper.net/one/cpu-software/rk3576-mainlining) - 為什麼 Flipper One 優先走主線而不是原廠 BSP，以及這對元件支援的影響。
+- [Sending kernel and U-Boot patches](https://docs.flipper.net/one/cpu-software/rk3576-mainlining#sending-kernel-and-u-boot-patches) - 開發者入口網站的指南（2026 年 12 月新增），說明如何貢獻核心與 U-Boot 修改：Flipper 偏好把修補寄到上游郵件列表，而不是對它的分支開 PR；修補需先在 Flipper One 或支援的 RK3576 開發板上測試，並用 b4 準備與寄送，遵守 Linux 與 U-Boot 的提交規則。
 - [Flipper One Linux kernel fork](https://github.com/flipperdevices/flipper-linux-kernel) - 在主線之上加入 Flipper 專屬修補。
 - [Flipper One U-Boot fork](https://github.com/flipperdevices/u-boot) - 追隨主線 U-Boot，並加入 Flipper 專屬的板級支援。
 - [uMTP-Responder fork](https://github.com/flipperdevices/uMTP-Responder) - Flipper 分支的 USB MTP 回應常駐程式；`flipper-devel` 分支加入電量、裝置類型與 SuperSpeed 描述元等修改，Flipper One 建置腳本與 Flipper OS 復原映像都設定了 `umtprd`。
@@ -125,7 +130,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [How to install a Linux image](https://docs.flipper.net/one/cpu-software/how-to-install-linux-image) - 用裝置上的安裝程式或手動燒錄，把 Flipper OS 裝到 microSD 或 UFS。
 - [Supported boards](https://docs.flipper.net/one/cpu-software/supported-boards) - 可執行官方 Flipper OS 映像的 RK3576 開發板，附 target 名稱、開機優先順序和 MaskROM 操作說明。
 - [Rockchip MaskROM mode](https://docs.flipper.net/one/cpu-software/maskrom-mode) - RK3576 如何選擇開機裝置，以及如何透過 USB 燒錄。
-- [linux-rk3576-npu](https://github.com/gahingwoo/linux-rk3576-npu) - 社群在 Radxa ROCK 4D 上進行的 RK3576 NPU 主線化工作（`rocket` 驅動與 Mesa Teflon），並附帶開源 LLM 執行環境 [charsiu](https://github.com/gahingwoo/charsiu)；並非 Flipper 專屬，但針對的正是 Flipper One 執行主線 Linux 的同一顆 SoC。
+- [linux-rockchip-npu (formerly linux-rk3576-npu)](https://github.com/gahingwoo/linux-rockchip-npu) - 社群在 Radxa ROCK 4D 上進行的 RK3576 NPU 主線化工作（`rocket` 驅動與 Mesa Teflon），並附帶開源 LLM 執行環境 [charsiu](https://github.com/gahingwoo/charsiu)；並非 Flipper 專屬，但針對的正是 Flipper One 執行主線 Linux 的同一顆 SoC。
 - [DshanPi-FlipperOS-linux-scripts](https://github.com/UdalovIvanw/DshanPi-FlipperOS-linux-scripts) - 社群輔助腳本，讓 Flipper OS 跑在 100ASK DshanPi A1（RK3576）上：修補開發板 DTB 與 BLS 開機項目以修正 xhci 核心崩潰與 eMMC CQE 錯誤，並把 Realtek RTL8852CE Wi-Fi 韌體裝進每個 Flipper OS profile；另附 [U-Boot defconfig](https://github.com/UdalovIvanw/dshanpi-A1-defconfig)，包含 Flipper OS 變體。
 - [Flipper One Development (Morgoth-Operations)](https://github.com/Morgoth-Operations/Flipper-One-Development) - 社群的筆記、建置腳本與修改，在 Flipper One 硬體出貨前，以 Banana Pi BPI-M5 Pro（與 ArmSoM Sige5 相同硬體，Flipper OS 目標名稱 `sige5`）當替代板來執行與建置 Flipper OS：從 microSD 開機的板子 bring-up、Wi-Fi overlay，以及可用的本機映像建置。
 
@@ -194,6 +199,10 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [Kali Linux Cyberdeck Edition for CardputerZero](https://github.com/on-my-machine-works/kali-on-cardputerzero) - 非官方的 M5Stack CardputerZero 用 Kali Linux（arm64）映像檔：開機直接進入以 Flipper One `flipctl-slint` 掌機介面為基礎打造的 320×170 Slint 殼層（`czctl`），內建來自 `flipctl-apps` 的 Flipper App Store、8899 埠瀏覽器 Web KVM、Wayland cyberdeck 應用與 USB-C OTG BadUSB 工具，同時保留原廠 M5 啟動器。
 - [POMEGRANATE](https://github.com/KaraZajac/POMEGRANATE) - 非官方、clean-room 實作（BSD-3-Clause）的 Wi-Fi 資安平台，專為 Flipper One 打造，建立在 Linux 原生無線堆疊（nl80211／mac80211、`hostapd`、`wpa_supplicant`）上：偵察、偽冒基地台與用戶端攻擊，以及對這些攻擊的偵測，可從裝置螢幕或網頁介面操作，並依每次任務為各介面（5G 數據機、兩個乙太網路埠、Wi-Fi）指派角色。
 - [qFlipper Hub](https://github.com/ANTONiO-eagle/qflipper-hub) - 非官方、開發預覽階段的配套 App（Rust，Linux ARM64，GPL-3.0-or-later 或 MIT），在 Flipper One 上執行，用 One 本身的螢幕與按鍵管理連接的 Flipper Zero：鏡像並操作 Zero 的畫面、瀏覽它的檔案與 App、檢查連線並把檔案備份到 One，以及實驗性的 Zero 韌體更新選單；面板、按鍵、USB／BLE 與實際 Zero 的搭配都還沒在硬體上驗證，也不是 FlipCTL 外掛。
+- [Flipper PS1](https://github.com/0xMartin/flipper-ps1-emulator) - 非官方的 Flipper One PlayStation 1 遊戲庫與模擬器前端（Rust，MIT），以 PCSX-ReARMed libretro 核心為基礎（核心、BIOS 與遊戲需另外準備）：按鍵設定、顯示選項、每款遊戲各自存檔，並可透過 WebRTC 或 WebSocket 把畫面投到電視或瀏覽器，同時 One 本身顯示控制器診斷；目前只在 Docker 預覽環境測試過，尚未在實機上測試。
+- [Holding Pattern](https://github.com/b38tn1k/holding-pattern) - 給 Flipper One 的獨立生成式音樂與現場演出 App（Rust，GPL-3.0），手勢介面靈感來自 Propellerhead 的 Figure，使用 Plaits 合成音色的 Rust 移植與 Hemisphere Suite 的生成演算法；尚未在實機上測試。
+- [Flipper One Explorer](https://github.com/delovoyhomie/flipper-one-explorer) - 瀏覽器中的 Flipper One 3D 模型，可以拆開、旋轉電路板，點擊晶片、連接埠與連接器查看規格；外殼使用 Flipper 的 B.1 CAD 檔，內部零件與位置為近似值。
+- [tsflipper](https://github.com/hiimtmac/tsflipper) - Flipper One 的 Tailscale App 原型（Rust/Slint，MIT），透過 LocalAPI 顯示系統 tailscaled 的狀態並切換幾項偏好設定（Tailscale DNS、子網路由、作為 exit node、區網存取），提供 QR code 登入，以及從 Tailscale apt 套件庫安裝 tailscaled 的一次性設定步驟。
 
 ## 相關生態系
 
