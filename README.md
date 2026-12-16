@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-108-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--14-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-109-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--16-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -14,16 +14,14 @@ This list tracks what's currently public, what's being worked on, and where to p
 
 ## New this week
 
-Added between 2026-12-08 and 2026-12-14 (derived from git history).
+Added between 2026-12-10 and 2026-12-16 (derived from git history).
 
+- [MeshCore (Flipper LoRa Module build)](https://github.com/flipperdevices/MeshCore) - Flipper Devices fork of MeshCore, the lightweight hybrid-routing mesh protocol for packet radios (MIT); its `flipperone-lora` branch adds a `flipper_lora_module` variant for the Flipper LoRa Module, a Flipper One accessory with an RP2354A and an SX1262 radio that links over USB CDC and has no display, button or battery of its own. [Dev Log #11](https://docs.flipper.net/one/dev-log/11) lists a Meshcore node (with external module) at 1.1 W.
 - [Sending kernel and U-Boot patches](https://docs.flipper.net/one/cpu-software/rk3576-mainlining#sending-kernel-and-u-boot-patches) - Developer-portal guide (added December 2026) to contributing kernel and U-Boot changes: Flipper prefers patches sent to the upstream mailing lists over pull requests to its forks, tested on Flipper One or a supported RK3576 board and prepared and sent with b4, following the Linux and U-Boot submission rules.
-- [Flipper One Field Validation Toolkit](https://github.com/cyxmedia/flipper-one-field-validation-toolkit) - Community, unofficial MIT Python scripts (README in English and Spanish) for checking a Flipper One (RK3576 / RP2350B): a `/proc/net` isolation and RNG health screen (NIST SP 800-90B), static checks of planned nftables bridge or tunnel rulesets, Welch t-test timing analysis of MCU samples, flow triage, and a CPU vs Mesa Teflon/Rocket NPU regression on a quantized MobileNet V1; ships hardware-free demos and SHA-256 hash-chained reports.
-- [qFlipper Hub](https://github.com/ANTONiO-eagle/qflipper-hub) - Unofficial development-preview companion app (Rust, Linux ARM64, GPL-3.0-or-later OR MIT) that runs on the Flipper One and manages a connected Flipper Zero from the One's own screen and buttons: mirror and control the Zero's screen, browse its files and apps, check the connection and back up files to the One, and an experimental Zero firmware update menu; the panel, buttons, USB/BLE and use with a real Zero are still unverified on hardware, and it is not a FlipCTL plug-in.
 - [Flipper PS1](https://github.com/0xMartin/flipper-ps1-emulator) - Unofficial PlayStation 1 game library and emulator frontend (Rust, MIT) for Flipper One, built on the PCSX-ReARMed libretro core (core, BIOS and games supplied separately): controls, display options, per-game saves, and casting gameplay to a TV or browser over WebRTC or WebSocket while the One shows controller diagnostics; so far tested only in the Docker-based preview, not on hardware.
 - [Holding Pattern](https://github.com/b38tn1k/holding-pattern) - Standalone generative music and live-performance app (Rust, GPL-3.0) for Flipper One, with a gestural interface inspired by Propellerhead's Figure, a Rust port of the Plaits synth voice and generative algorithms from the Hemisphere Suite; not yet tested on hardware.
 - [Flipper One Explorer](https://github.com/delovoyhomie/flipper-one-explorer) - Browser 3D model of Flipper One that you can take apart, rotating the boards and clicking chips, ports and connectors to see their specs; the enclosure uses Flipper's B.1 CAD files, while internal parts and their positions are approximate.
 - [tsflipper](https://github.com/hiimtmac/tsflipper) - Prototype Tailscale app (Rust/Slint, MIT) for Flipper One that shows the system tailscaled's status and toggles a few preferences (Tailscale DNS, subnet routes, running as an exit node, LAN access) through its LocalAPI, with QR-code sign-in and a one-time setup step that installs tailscaled from Tailscale's apt repository.
-- [Flipper One raises millions on Kickstarter: What does this $399 Linux gadget actually do?](https://thegadgetflow.com/blog/flipper-one-raises-millions-on-kickstarter/) (December 2026) - Gadget Flow explainer on the Kickstarter campaign: the three main uses (inline network monitoring with the two Gigabit ports and Wi-Fi monitor mode, travel router and VPN gateway, portable network testing), the main specs including the cut to 4 GB RAM + 64 GB base with paid upgrades, module bundle prices, how it differs from Flipper Zero, and the December 17, 2026 deadline and July 2027 target ship date.
 
 ---
 
@@ -52,7 +50,7 @@ How the entries split between official Flipper Devices sources, community projec
 |---|---:|---:|---:|
 | [Official resources](#official-resources) | 9 | 0 | 0 |
 | [Sub-projects](#sub-projects) | 7 | 0 | 0 |
-| [Hardware](#hardware) | 9 | 0 | 2 |
+| [Hardware](#hardware) | 10 | 0 | 2 |
 | [Boot, kernel, and userspace](#boot-kernel-and-userspace) | 11 | 3 | 0 |
 | [Flipper OS and FlipCTL](#flipper-os-and-flipctl) | 12 | 0 | 0 |
 | [MCU firmware](#mcu-firmware) | 6 | 0 | 0 |
@@ -61,7 +59,7 @@ How the entries split between official Flipper Devices sources, community projec
 | [Adjacent ecosystems](#adjacent-ecosystems) | 3 | 1 | 0 |
 | [Community](#community) | 3 | 0 | 0 |
 | [Articles and announcements](#articles-and-announcements) | 4 | 0 | 2 |
-| **Total** | **67** | **36** | **5** |
+| **Total** | **68** | **36** | **5** |
 
 ## Official resources
 
@@ -116,6 +114,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 ### Wireless
 
 - MediaTek MT7921AUN - Wi-Fi 6E + Bluetooth combo. The team has noted they're still validating this choice and welcome alternative chip suggestions in the [help-wanted Wi-Fi testing thread](https://docs.flipper.net/one/hardware/wifi-bluetooth).
+- [MeshCore (Flipper LoRa Module build)](https://github.com/flipperdevices/MeshCore) - Flipper Devices fork of MeshCore, the lightweight hybrid-routing mesh protocol for packet radios (MIT); its `flipperone-lora` branch adds a `flipper_lora_module` variant for the Flipper LoRa Module, a Flipper One accessory with an RP2354A and an SX1262 radio that links over USB CDC and has no display, button or battery of its own. [Dev Log #11](https://docs.flipper.net/one/dev-log/11) lists a Meshcore node (with external module) at 1.1 W.
 
 ## Boot, kernel, and userspace
 
