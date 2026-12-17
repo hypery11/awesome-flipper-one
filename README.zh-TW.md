@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-109-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--16-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-109-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--17-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -18,7 +18,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 - [MeshCore (Flipper LoRa Module build)](https://github.com/flipperdevices/MeshCore) - Flipper Devices 的 MeshCore 分支：MeshCore 是給封包無線電使用的輕量混合路由網狀協定（MIT）；其 `flipperone-lora` 分支新增 `flipper_lora_module` variant，對象是 Flipper LoRa Module，一款採用 RP2354A 與 SX1262 無線電、透過 USB CDC 連線、本身沒有螢幕、按鈕或電池的 Flipper One 配件。[Dev Log #11](https://docs.flipper.net/one/dev-log/11) 列出 Meshcore 節點（搭配外接模組）功耗為 1.1 W。
 - [Sending kernel and U-Boot patches](https://docs.flipper.net/one/cpu-software/rk3576-mainlining#sending-kernel-and-u-boot-patches) - 開發者入口網站的指南（2026 年 12 月新增），說明如何貢獻核心與 U-Boot 修改：Flipper 偏好把修補寄到上游郵件列表，而不是對它的分支開 PR；修補需先在 Flipper One 或支援的 RK3576 開發板上測試，並用 b4 準備與寄送，遵守 Linux 與 U-Boot 的提交規則。
-- [Flipper PS1](https://github.com/0xMartin/flipper-ps1-emulator) - 非官方的 Flipper One PlayStation 1 遊戲庫與模擬器前端（Rust，MIT），以 PCSX-ReARMed libretro 核心為基礎（核心、BIOS 與遊戲需另外準備）：按鍵設定、顯示選項、每款遊戲各自存檔，並可透過 WebRTC 或 WebSocket 把畫面投到電視或瀏覽器，同時 One 本身顯示控制器診斷；目前只在 Docker 預覽環境測試過，尚未在實機上測試。
+- [FlipStation 1 (formerly Flipper PS1)](https://github.com/0xMartin/flipstation-1) - 非官方的 Flipper One PlayStation 1 遊戲庫與模擬器前端（Rust，MIT），以 PCSX-ReARMed libretro 核心為基礎（核心、BIOS 與遊戲需另外準備）：按鍵設定、顯示選項、每款遊戲各自存檔，並可透過 WebRTC 或 WebSocket 把畫面投到電視或瀏覽器，同時 One 本身顯示控制器診斷；目前只在 Docker 預覽環境測試過，尚未在實機上測試。
 - [Holding Pattern](https://github.com/b38tn1k/holding-pattern) - 給 Flipper One 的獨立生成式音樂與現場演出 App（Rust，GPL-3.0），手勢介面靈感來自 Propellerhead 的 Figure，使用 Plaits 合成音色的 Rust 移植與 Hemisphere Suite 的生成演算法；尚未在實機上測試。
 - [Flipper One Explorer](https://github.com/delovoyhomie/flipper-one-explorer) - 瀏覽器中的 Flipper One 3D 模型，可以拆開、旋轉電路板，點擊晶片、連接埠與連接器查看規格；外殼使用 Flipper 的 B.1 CAD 檔，內部零件與位置為近似值。
 - [tsflipper](https://github.com/hiimtmac/tsflipper) - Flipper One 的 Tailscale App 原型（Rust/Slint，MIT），透過 LocalAPI 顯示系統 tailscaled 的狀態並切換幾項偏好設定（Tailscale DNS、子網路由、作為 exit node、區網存取），提供 QR code 登入，以及從 Tailscale apt 套件庫安裝 tailscaled 的一次性設定步驟。
@@ -198,7 +198,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [Kali Linux Cyberdeck Edition for CardputerZero](https://github.com/on-my-machine-works/kali-on-cardputerzero) - 非官方的 M5Stack CardputerZero 用 Kali Linux（arm64）映像檔：開機直接進入以 Flipper One `flipctl-slint` 掌機介面為基礎打造的 320×170 Slint 殼層（`czctl`），內建來自 `flipctl-apps` 的 Flipper App Store、8899 埠瀏覽器 Web KVM、Wayland cyberdeck 應用與 USB-C OTG BadUSB 工具，同時保留原廠 M5 啟動器。
 - [POMEGRANATE](https://github.com/KaraZajac/POMEGRANATE) - 非官方、clean-room 實作（BSD-3-Clause）的 Wi-Fi 資安平台，專為 Flipper One 打造，建立在 Linux 原生無線堆疊（nl80211／mac80211、`hostapd`、`wpa_supplicant`）上：偵察、偽冒基地台與用戶端攻擊，以及對這些攻擊的偵測，可從裝置螢幕或網頁介面操作，並依每次任務為各介面（5G 數據機、兩個乙太網路埠、Wi-Fi）指派角色。
 - [qFlipper Hub](https://github.com/ANTONiO-eagle/qflipper-hub) - 非官方、開發預覽階段的配套 App（Rust，Linux ARM64，GPL-3.0-or-later 或 MIT），在 Flipper One 上執行，用 One 本身的螢幕與按鍵管理連接的 Flipper Zero：鏡像並操作 Zero 的畫面、瀏覽它的檔案與 App、檢查連線並把檔案備份到 One，以及實驗性的 Zero 韌體更新選單；面板、按鍵、USB／BLE 與實際 Zero 的搭配都還沒在硬體上驗證，也不是 FlipCTL 外掛。
-- [Flipper PS1](https://github.com/0xMartin/flipper-ps1-emulator) - 非官方的 Flipper One PlayStation 1 遊戲庫與模擬器前端（Rust，MIT），以 PCSX-ReARMed libretro 核心為基礎（核心、BIOS 與遊戲需另外準備）：按鍵設定、顯示選項、每款遊戲各自存檔，並可透過 WebRTC 或 WebSocket 把畫面投到電視或瀏覽器，同時 One 本身顯示控制器診斷；目前只在 Docker 預覽環境測試過，尚未在實機上測試。
+- [FlipStation 1 (formerly Flipper PS1)](https://github.com/0xMartin/flipstation-1) - 非官方的 Flipper One PlayStation 1 遊戲庫與模擬器前端（Rust，MIT），以 PCSX-ReARMed libretro 核心為基礎（核心、BIOS 與遊戲需另外準備）：按鍵設定、顯示選項、每款遊戲各自存檔，並可透過 WebRTC 或 WebSocket 把畫面投到電視或瀏覽器，同時 One 本身顯示控制器診斷；目前只在 Docker 預覽環境測試過，尚未在實機上測試。
 - [Holding Pattern](https://github.com/b38tn1k/holding-pattern) - 給 Flipper One 的獨立生成式音樂與現場演出 App（Rust，GPL-3.0），手勢介面靈感來自 Propellerhead 的 Figure，使用 Plaits 合成音色的 Rust 移植與 Hemisphere Suite 的生成演算法；尚未在實機上測試。
 - [Flipper One Explorer](https://github.com/delovoyhomie/flipper-one-explorer) - 瀏覽器中的 Flipper One 3D 模型，可以拆開、旋轉電路板，點擊晶片、連接埠與連接器查看規格；外殼使用 Flipper 的 B.1 CAD 檔，內部零件與位置為近似值。
 - [tsflipper](https://github.com/hiimtmac/tsflipper) - Flipper One 的 Tailscale App 原型（Rust/Slint，MIT），透過 LocalAPI 顯示系統 tailscaled 的狀態並切換幾項偏好設定（Tailscale DNS、子網路由、作為 exit node、區網存取），提供 QR code 登入，以及從 Tailscale apt 套件庫安裝 tailscaled 的一次性設定步驟。
