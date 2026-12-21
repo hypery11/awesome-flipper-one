@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-112-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--18-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-113-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--21-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,17 +14,14 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-12-12 至 2026-12-18 新增的條目（依 git 紀錄整理）。
+2026-12-15 至 2026-12-21 新增項目（依 git 紀錄產生）。
 
+- [flipperone-web-recovery](https://github.com/flipperdevices/flipperone-web-recovery) - 官方 Chromium WebUSB／Web Serial 韌體救援網頁工具，無需安裝任何軟體即可為 Flipper One 恢復韌體：透過 PICOBOOT（RP2350）寫入 MCU 救援 UF2、透過 RK3576 MaskROM 載入 `installer-falcon-loader.bin`，以及刷寫 Flipper OS。
 - [pico-kvstore（flipperdevices 分支）](https://github.com/flipperdevices/pico-kvstore) - Flipper Devices 維護的 `oyama/pico-kvstore` 分支（C，BSD-3-Clause），針對 Raspberry Pi Pico（RP2040）與 Pico 2（RP2350）設計的輕量級日誌結構鍵值儲存庫。
 - [Flipper One Demo](https://github.com/mkay489/flipper-one-demo) - 獨立開發的瀏覽器互動式 Flipper One 模擬器（TypeScript，MIT），可在單一分頁中模擬按鍵控制、螢幕、設定檔與應用程式。
 - [flipper-npu-ids](https://github.com/tjsooley/flipper-npu-ids) - 實驗性的 Flipper One NPU 輔助封包嗅探與基礎入侵偵測工具（Python），使用 `rknn-toolkit-lite2` 與 `onnxruntime`。
 - [MeshCore (Flipper LoRa Module build)](https://github.com/flipperdevices/MeshCore) - Flipper Devices 的 MeshCore 分支：MeshCore 是給封包無線電使用的輕量混合路由網狀協定（MIT）；其 `flipperone-lora` 分支新增 `flipper_lora_module` variant，對象是 Flipper LoRa Module，一款採用 RP2354A 與 SX1262 無線電、透過 USB CDC 連線、本身沒有螢幕、按鈕或電池的 Flipper One 配件。[Dev Log #11](https://docs.flipper.net/one/dev-log/11) 列出 Meshcore 節點（搭配外接模組）功耗為 1.1 W。
-- [Sending kernel and U-Boot patches](https://docs.flipper.net/one/cpu-software/rk3576-mainlining#sending-kernel-and-u-boot-patches) - 開發者入口網站的指南（2026 年 12 月新增），說明如何貢獻核心與 U-Boot 修改：Flipper 偏好把修補寄到上游郵件列表，而不是對它的分支開 PR；修補需先在 Flipper One 或支援的 RK3576 開發板上測試，並用 b4 準備與寄送，遵守 Linux 與 U-Boot 的提交規則。
 - [FlipStation 1 (formerly Flipper PS1)](https://github.com/0xMartin/flipstation-1) - 非官方的 Flipper One PlayStation 1 遊戲庫與模擬器前端（Rust，MIT），以 PCSX-ReARMed libretro 核心為基礎（核心、BIOS 與遊戲需另外準備）：按鍵設定、顯示選項、每款遊戲各自存檔，並可透過 WebRTC 或 WebSocket 把畫面投到電視或瀏覽器，同時 One 本身顯示控制器診斷；目前只在 Docker 預覽環境測試過，尚未在實機上測試。
-- [Holding Pattern](https://github.com/b38tn1k/holding-pattern) - 給 Flipper One 的獨立生成式音樂與現場演出 App（Rust，GPL-3.0），手勢介面靈感來自 Propellerhead 的 Figure，使用 Plaits 合成音色的 Rust 移植與 Hemisphere Suite 的生成演算法；尚未在實機上測試。
-- [Flipper One Explorer](https://github.com/delovoyhomie/flipper-one-explorer) - 瀏覽器中的 Flipper One 3D 模型，可以拆開、旋轉電路板，點擊晶片、連接埠與連接器查看規格；外殼使用 Flipper 的 B.1 CAD 檔，內部零件與位置為近似值。
-- [tsflipper](https://github.com/hiimtmac/tsflipper) - Flipper One 的 Tailscale App 原型（Rust/Slint，MIT），透過 LocalAPI 顯示系統 tailscaled 的狀態並切換幾項偏好設定（Tailscale DNS、子網路由、作為 exit node、區網存取），提供 QR code 登入，以及從 Tailscale apt 套件庫安裝 tailscaled 的一次性設定步驟。
 
 ---
 
@@ -55,14 +52,14 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 | [子專案](#子專案) | 7 | 0 | 0 |
 | [硬體](#硬體) | 10 | 0 | 2 |
 | [開機、核心與使用者空間](#開機核心與使用者空間) | 11 | 3 | 0 |
-| [Flipper OS 與 FlipCTL](#flipper-os-與-flipctl) | 12 | 0 | 0 |
+| [Flipper OS 與 FlipCTL](#flipper-os-與-flipctl) | 13 | 0 | 0 |
 | [MCU 韌體](#mcu-韌體) | 7 | 0 | 0 |
 | [測試與開發工具](#測試與開發工具) | 3 | 2 | 1 |
 | [社群工具](#社群工具) | 0 | 32 | 0 |
 | [相關生態系](#相關生態系) | 3 | 1 | 0 |
 | [社群](#社群) | 3 | 0 | 0 |
 | [文章與公告](#文章與公告) | 4 | 0 | 2 |
-| **合計** | **69** | **38** | **5** |
+| **合計** | **70** | **38** | **5** |
 
 ## 官方資源
 
@@ -150,6 +147,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [flipperos-boot-menu](https://github.com/flipperdevices/flipperos-boot-menu) - Buildroot initramfs，在螢幕上列出可開機的設定檔，再用 kexec 進入選中的那一個。
 - [flipperos-recovery](https://github.com/flipperdevices/flipperos-recovery) - 最小化、不可變的救援 initramfs，完全在 RAM 中執行，因此可以重新燒錄儲存裝置。
 - [flipperos-btrfs-tools](https://github.com/flipperdevices/flipperos-btrfs-tools) - 管理 btrfs OS 設定檔、快照和 BLS 開機項目的 POSIX sh 工具。
+- [flipperone-web-recovery](https://github.com/flipperdevices/flipperone-web-recovery) - 官方 Chromium WebUSB／Web Serial 韌體救援網頁工具，無需安裝任何軟體即可為 Flipper One 恢復韌體：透過 PICOBOOT（RP2350）寫入 MCU 救援 UF2、透過 RK3576 MaskROM 載入 `installer-falcon-loader.bin`，以及刷寫 Flipper OS。
 
 ## MCU 韌體
 
