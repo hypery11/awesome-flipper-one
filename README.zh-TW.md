@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-113-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--21-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-113-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--22-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,7 +14,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-12-15 至 2026-12-21 新增項目（依 git 紀錄產生）。
+2026-12-16 至 2026-12-22 新增項目（依 git 紀錄產生）。
 
 - [flipperone-web-recovery](https://github.com/flipperdevices/flipperone-web-recovery) - 官方 Chromium WebUSB／Web Serial 韌體救援網頁工具，無需安裝任何軟體即可為 Flipper One 恢復韌體：透過 PICOBOOT（RP2350）寫入 MCU 救援 UF2、透過 RK3576 MaskROM 載入 `installer-falcon-loader.bin`，以及刷寫 Flipper OS。
 - [pico-kvstore（flipperdevices 分支）](https://github.com/flipperdevices/pico-kvstore) - Flipper Devices 維護的 `oyama/pico-kvstore` 分支（C，BSD-3-Clause），針對 Raspberry Pi Pico（RP2040）與 Pico 2（RP2350）設計的輕量級日誌結構鍵值儲存庫。
@@ -83,7 +83,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 | ⚙️ 機構 | [flipperone-mechanics](https://github.com/flipperdevices/flipperone-mechanics) | [board #15](https://github.com/orgs/flipperdevices/projects/15) |
 | 🐧 Linux（CPU 軟體） | [flipperone-linux-build-scripts](https://github.com/flipperdevices/flipperone-linux-build-scripts) | [board #11](https://github.com/orgs/flipperdevices/projects/11) |
 | 🕹️ MCU 韌體 | [flipperone-mcu-firmware](https://github.com/flipperdevices/flipperone-mcu-firmware) | [board #8](https://github.com/orgs/flipperdevices/projects/8) |
-| 🎨 使用者介面 | [flipperone-ui](https://github.com/flipperdevices/flipperone-ui) | [board #12](https://github.com/orgs/flipperdevices/projects/12) |
+| 🎨 使用者介面 | [flipperone-ui](https://github.com/flipperdevices/flipperone-ui)（已封存，檢查日期 2026-12-22） | [board #12](https://github.com/orgs/flipperdevices/projects/12) |
 | 🧪 測試 | [flipperone-testing](https://github.com/flipperdevices/flipperone-testing) | [board #14](https://github.com/orgs/flipperdevices/projects/14) |
 | 📚 文件 | [flipperone-docs](https://github.com/flipperdevices/flipperone-docs) | [board #10](https://github.com/orgs/flipperdevices/projects/10) |
 
@@ -138,7 +138,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [Flipper OS docs](https://docs.flipper.net/one/cpu-software/flipper-os) - Flipper OS 的設計概念：在 Debian 之上可切換的 OS 設定檔（profile）。
 - [FlipCTL docs](https://docs.flipper.net/one/cpu-software/flipctl) - 驅動裝置螢幕、網頁瀏覽器和 SSH 控制介面的 UI 框架。
 - [flipctl](https://github.com/flipperdevices/flipctl) - FlipCTL 原始碼：後端包裝 systemd、網路設定和命令列工具，前端用 HTML/JS。
-- [flipctl-slint](https://github.com/flipperdevices/flipctl-slint) - 用 Slint 實作的 Flipper One UI，給 256×144 SPI 面板使用，安裝程式和開機選單共用。
+- [flipctl](https://github.com/flipperdevices/flipctl) - 用 Slint 實作的 Flipper One UI，給 256×144 SPI 面板使用，安裝程式和開機選單共用。
 - [flipctl-fonts](https://github.com/flipperdevices/flipctl-fonts) - 為 FlipCTL UI 調整過的像素字型。
 - [flipctl-apps](https://github.com/flipperdevices/flipctl-apps) - Flipper One 應用程式管理器可安裝之 App 的目錄（`apps.toml`）與發行下載，例如測試工具、瀏覽器與遊戲。
 - [5G Modem app](https://docs.flipper.net/one/cpu-software/flipctl/5g-modem-app) - FlipCTL 行動網路數據機畫面的需求與規劃，透過 D-Bus 讀取 ModemManager；截圖來自搭載 Quectel RM520N-GL 的原型。

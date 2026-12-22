@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-113-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--21-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-113-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--22-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -14,7 +14,7 @@ This list tracks what's currently public, what's being worked on, and where to p
 
 ## New this week
 
-Added between 2026-12-15 and 2026-12-21 (derived from git history).
+Added between 2026-12-16 and 2026-12-22 (derived from git history).
 
 - [flipperone-web-recovery](https://github.com/flipperdevices/flipperone-web-recovery) - Official Chromium WebUSB/Web Serial firmware recovery app for Flipper One: flashes MCU recovery UF2 over PICOBOOT (RP2350), uploads `installer-falcon-loader.bin` over RK3576 MaskROM, and flashes Flipper OS with nothing to install.
 - [pico-kvstore (flipperdevices fork)](https://github.com/flipperdevices/pico-kvstore) - Flipper Devices fork (C, BSD-3-Clause) of `oyama/pico-kvstore`, a lightweight log-structured key-value store for Raspberry Pi Pico (RP2040) and Pico 2 (RP2350).
@@ -83,7 +83,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 | ⚙️ Mechanics | [flipperone-mechanics](https://github.com/flipperdevices/flipperone-mechanics) | [board #15](https://github.com/orgs/flipperdevices/projects/15) |
 | 🐧 Linux (CPU software) | [flipperone-linux-build-scripts](https://github.com/flipperdevices/flipperone-linux-build-scripts) | [board #11](https://github.com/orgs/flipperdevices/projects/11) |
 | 🕹️ MCU firmware | [flipperone-mcu-firmware](https://github.com/flipperdevices/flipperone-mcu-firmware) | [board #8](https://github.com/orgs/flipperdevices/projects/8) |
-| 🎨 User interface | [flipperone-ui](https://github.com/flipperdevices/flipperone-ui) | [board #12](https://github.com/orgs/flipperdevices/projects/12) |
+| 🎨 User interface | [flipperone-ui](https://github.com/flipperdevices/flipperone-ui) (archived, checked 2026-12-22) | [board #12](https://github.com/orgs/flipperdevices/projects/12) |
 | 🧪 Testing | [flipperone-testing](https://github.com/flipperdevices/flipperone-testing) | [board #14](https://github.com/orgs/flipperdevices/projects/14) |
 | 📚 Docs | [flipperone-docs](https://github.com/flipperdevices/flipperone-docs) | [board #10](https://github.com/orgs/flipperdevices/projects/10) |
 
@@ -138,7 +138,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 - [Flipper OS docs](https://docs.flipper.net/one/cpu-software/flipper-os) - The concept behind Flipper OS: switchable OS profiles on top of Debian.
 - [FlipCTL docs](https://docs.flipper.net/one/cpu-software/flipctl) - The UI framework that drives the device screen, web browser, and SSH control interfaces.
 - [flipctl](https://github.com/flipperdevices/flipctl) - FlipCTL source: a backend that wraps systemd, networking, and CLI tools, plus an HTML/JS frontend.
-- [flipctl-slint](https://github.com/flipperdevices/flipctl-slint) - Slint implementation of the Flipper One UI for the 256×144 SPI panel, shared by the installer and the boot menu.
+- [flipctl](https://github.com/flipperdevices/flipctl) - Slint implementation of the Flipper One UI for the 256×144 SPI panel, shared by the installer and the boot menu.
 - [flipctl-fonts](https://github.com/flipperdevices/flipctl-fonts) - Pixel fonts adapted for the FlipCTL UI.
 - [flipctl-apps](https://github.com/flipperdevices/flipctl-apps) - Catalog (`apps.toml`) and release downloads for the apps a Flipper One can install from its app manager, such as test tools, a browser, and games.
 - [5G Modem app](https://docs.flipper.net/one/cpu-software/flipctl/5g-modem-app) - Requirements and plan for FlipCTL's cellular modem screen, which reads ModemManager over D-Bus; screenshots come from a prototype running a Quectel RM520N-GL.
