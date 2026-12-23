@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-113-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--22-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-116-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--23-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -14,14 +14,15 @@ This list tracks what's currently public, what's being worked on, and where to p
 
 ## New this week
 
-Added between 2026-12-16 and 2026-12-22 (derived from git history).
+Added between 2026-12-17 and 2026-12-23 (derived from git history).
 
 - [flipperone-web-recovery](https://github.com/flipperdevices/flipperone-web-recovery) - Official Chromium WebUSB/Web Serial firmware recovery app for Flipper One: flashes MCU recovery UF2 over PICOBOOT (RP2350), uploads `installer-falcon-loader.bin` over RK3576 MaskROM, and flashes Flipper OS with nothing to install.
 - [pico-kvstore (flipperdevices fork)](https://github.com/flipperdevices/pico-kvstore) - Flipper Devices fork (C, BSD-3-Clause) of `oyama/pico-kvstore`, a lightweight log-structured key-value store for Raspberry Pi Pico (RP2040) and Pico 2 (RP2350).
 - [Flipper One Demo](https://github.com/mkay489/flipper-one-demo) - Independent, interactive web-based Flipper One simulator (TypeScript, MIT) that simulates controls, screen, profiles and apps in one browser tab.
 - [flipper-npu-ids](https://github.com/tjsooley/flipper-npu-ids) - Experimental NPU-assisted packet sniffer and basic intrusion detector (Python) for Flipper One using `rknn-toolkit-lite2` and `onnxruntime`.
-- [MeshCore (Flipper LoRa Module build)](https://github.com/flipperdevices/MeshCore) - Flipper Devices fork of MeshCore, the lightweight hybrid-routing mesh protocol for packet radios (MIT); its `flipperone-lora` branch adds a `flipper_lora_module` variant for the Flipper LoRa Module, a Flipper One accessory with an RP2354A and an SX1262 radio that links over USB CDC and has no display, button or battery of its own. [Dev Log #11](https://docs.flipper.net/one/dev-log/11) lists a Meshcore node (with external module) at 1.1 W.
-- [FlipStation 1 (formerly Flipper PS1)](https://github.com/0xMartin/flipstation-1) - Unofficial PlayStation 1 game library and emulator frontend (Rust, MIT) for Flipper One, built on the PCSX-ReARMed libretro core (core, BIOS and games supplied separately): controls, display options, per-game saves, and casting gameplay to a TV or browser over WebRTC or WebSocket while the One shows controller diagnostics; so far tested only in the Docker-based preview, not on hardware.
+- [FlopaStore](https://github.com/aifadetri/FlopaStore) - Unofficial community app store for FlipCTL (Python): browse a GitHub-hosted catalog on the device screen, install and update Python apps, or add your own HTTPS catalog; some apps can be tried in a desktop browser. Also supports flopaNX.
+- [flopaDrop](https://github.com/aifadetri/flopaDrop) - Unofficial Wi-Fi transfer app for FlipCTL (Python): scan a QR code to send files, paste scripts or install Python apps from a browser, with pairing and each save confirmed on the device. Screenshots come from an ARM64 test system.
+- [Flipper One wallpaper for macOS](https://github.com/ssecsd/flipperone-macos-wallpaper) - Unofficial macOS wallpaper extension (Swift, MIT) that draws the Flipper One desktop dolphin and scrolling device menus live with Metal, in ten colours or your accent colour; not notarized by Apple.
 
 ---
 
@@ -55,11 +56,11 @@ How the entries split between official Flipper Devices sources, community projec
 | [Flipper OS and FlipCTL](#flipper-os-and-flipctl) | 13 | 0 | 0 |
 | [MCU firmware](#mcu-firmware) | 7 | 0 | 0 |
 | [Testing and developer tooling](#testing-and-developer-tooling) | 3 | 2 | 1 |
-| [Community tools](#community-tools) | 0 | 32 | 0 |
+| [Community tools](#community-tools) | 0 | 35 | 0 |
 | [Adjacent ecosystems](#adjacent-ecosystems) | 3 | 1 | 0 |
 | [Community](#community) | 3 | 0 | 0 |
 | [Articles and announcements](#articles-and-announcements) | 4 | 0 | 2 |
-| **Total** | **70** | **38** | **5** |
+| **Total** | **70** | **41** | **5** |
 
 ## Official resources
 
@@ -206,6 +207,9 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 - [tsflipper](https://github.com/hiimtmac/tsflipper) - Prototype Tailscale app (Rust/Slint, MIT) for Flipper One that shows the system tailscaled's status and toggles a few preferences (Tailscale DNS, subnet routes, running as an exit node, LAN access) through its LocalAPI, with QR-code sign-in and a one-time setup step that installs tailscaled from Tailscale's apt repository.
 - [Flipper One Demo](https://github.com/mkay489/flipper-one-demo) - Independent, interactive web-based Flipper One simulator (TypeScript, MIT) that simulates controls, screen, profiles and apps in one browser tab.
 - [flipper-npu-ids](https://github.com/tjsooley/flipper-npu-ids) - Experimental NPU-assisted packet sniffer and basic intrusion detector (Python) for Flipper One using `rknn-toolkit-lite2` and `onnxruntime`.
+- [FlopaStore](https://github.com/aifadetri/FlopaStore) - Unofficial community app store for FlipCTL (Python): browse a GitHub-hosted catalog on the device screen, install and update Python apps, or add your own HTTPS catalog; some apps can be tried in a desktop browser. Also supports flopaNX.
+- [flopaDrop](https://github.com/aifadetri/flopaDrop) - Unofficial Wi-Fi transfer app for FlipCTL (Python): scan a QR code to send files, paste scripts or install Python apps from a browser, with pairing and each save confirmed on the device. Screenshots come from an ARM64 test system.
+- [Flipper One wallpaper for macOS](https://github.com/ssecsd/flipperone-macos-wallpaper) - Unofficial macOS wallpaper extension (Swift, MIT) that draws the Flipper One desktop dolphin and scrolling device menus live with Metal, in ten colours or your accent colour; not notarized by Apple.
 
 ## Adjacent ecosystems
 
