@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-116-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--23-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-118-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--24-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,7 +14,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-12-17 至 2026-12-23 新增項目（依 git 紀錄產生）。
+2026-12-18 至 2026-12-24 新增項目（依 git 紀錄產生）。
 
 - [flipperone-web-recovery](https://github.com/flipperdevices/flipperone-web-recovery) - 官方 Chromium WebUSB／Web Serial 韌體救援網頁工具，無需安裝任何軟體即可為 Flipper One 恢復韌體：透過 PICOBOOT（RP2350）寫入 MCU 救援 UF2、透過 RK3576 MaskROM 載入 `installer-falcon-loader.bin`，以及刷寫 Flipper OS。
 - [pico-kvstore（flipperdevices 分支）](https://github.com/flipperdevices/pico-kvstore) - Flipper Devices 維護的 `oyama/pico-kvstore` 分支（C，BSD-3-Clause），針對 Raspberry Pi Pico（RP2040）與 Pico 2（RP2350）設計的輕量級日誌結構鍵值儲存庫。
@@ -23,6 +23,8 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [FlopaStore](https://github.com/aifadetri/FlopaStore) - 非官方的 FlipCTL 社群應用程式商店（Python）：在裝置螢幕上瀏覽託管於 GitHub 的目錄、安裝與更新 Python 應用程式，或加入自己的 HTTPS 目錄；部分應用程式可在桌面瀏覽器試用。也支援 flopaNX。
 - [flopaDrop](https://github.com/aifadetri/flopaDrop) - 非官方的 FlipCTL Wi-Fi 傳輸應用程式（Python）：掃描 QR code 即可從瀏覽器傳送檔案、貼上腳本或安裝 Python 應用程式，配對與每次儲存都需在裝置上確認。截圖來自 ARM64 測試系統。
 - [Flipper One wallpaper for macOS](https://github.com/ssecsd/flipperone-macos-wallpaper) - 非官方的 macOS 桌布延伸功能（Swift，MIT），以 Metal 即時繪製 Flipper One 桌面的海豚與捲動的裝置選單，提供十種顏色或系統強調色；未經 Apple 公證。
+- [Starter Kit for Flipper One](https://github.com/jaredwards/flipper-one-starter-kit) - 非官方的 Debian Bash 腳本教學，現在就能在 Raspberry Pi 或 Linux 筆電上執行，並預計可直接搬到 Flipper One：旅行路由器、WireGuard、廣告阻擋、網路測試、Wi-Fi 勘測等。腳本採 MIT 授權；作者另售內容更完整的付費版。
+- [flipper-one-lte](https://github.com/ide/flipper-one-lte) - 研究文章（MIT），探討 Flipper One 能否不靠行動網路數據機，改用 MT7921 Wi-Fi 晶片、USB SDR 擴充模組與內建 eSIM 執行軟體定義的 4G LTE。僅為分析，並非可運作的實作。
 
 ---
 
@@ -56,11 +58,11 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 | [Flipper OS 與 FlipCTL](#flipper-os-與-flipctl) | 13 | 0 | 0 |
 | [MCU 韌體](#mcu-韌體) | 7 | 0 | 0 |
 | [測試與開發工具](#測試與開發工具) | 3 | 2 | 1 |
-| [社群工具](#社群工具) | 0 | 35 | 0 |
+| [社群工具](#社群工具) | 0 | 37 | 0 |
 | [相關生態系](#相關生態系) | 3 | 1 | 0 |
 | [社群](#社群) | 3 | 0 | 0 |
 | [文章與公告](#文章與公告) | 4 | 0 | 2 |
-| **合計** | **70** | **41** | **5** |
+| **合計** | **70** | **43** | **5** |
 
 ## 官方資源
 
@@ -138,7 +140,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 - [Flipper OS docs](https://docs.flipper.net/one/cpu-software/flipper-os) - Flipper OS 的設計概念：在 Debian 之上可切換的 OS 設定檔（profile）。
 - [FlipCTL docs](https://docs.flipper.net/one/cpu-software/flipctl) - 驅動裝置螢幕、網頁瀏覽器和 SSH 控制介面的 UI 框架。
-- [flipctl](https://github.com/flipperdevices/flipctl) - FlipCTL 原始碼：後端包裝 systemd、網路設定和命令列工具，前端用 HTML/JS。
+- [flipctl-legacy（原 flipctl）](https://github.com/flipperdevices/flipctl-legacy) - FlipCTL 原始碼：後端包裝 systemd、網路設定和命令列工具，前端用 HTML/JS。已封存（2026-12-24 檢查）。
 - [flipctl](https://github.com/flipperdevices/flipctl) - 用 Slint 實作的 Flipper One UI，給 256×144 SPI 面板使用，安裝程式和開機選單共用。
 - [flipctl-fonts](https://github.com/flipperdevices/flipctl-fonts) - 為 FlipCTL UI 調整過的像素字型。
 - [flipctl-apps](https://github.com/flipperdevices/flipctl-apps) - Flipper One 應用程式管理器可安裝之 App 的目錄（`apps.toml`）與發行下載，例如測試工具、瀏覽器與遊戲。
@@ -210,6 +212,8 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [FlopaStore](https://github.com/aifadetri/FlopaStore) - 非官方的 FlipCTL 社群應用程式商店（Python）：在裝置螢幕上瀏覽託管於 GitHub 的目錄、安裝與更新 Python 應用程式，或加入自己的 HTTPS 目錄；部分應用程式可在桌面瀏覽器試用。也支援 flopaNX。
 - [flopaDrop](https://github.com/aifadetri/flopaDrop) - 非官方的 FlipCTL Wi-Fi 傳輸應用程式（Python）：掃描 QR code 即可從瀏覽器傳送檔案、貼上腳本或安裝 Python 應用程式，配對與每次儲存都需在裝置上確認。截圖來自 ARM64 測試系統。
 - [Flipper One wallpaper for macOS](https://github.com/ssecsd/flipperone-macos-wallpaper) - 非官方的 macOS 桌布延伸功能（Swift，MIT），以 Metal 即時繪製 Flipper One 桌面的海豚與捲動的裝置選單，提供十種顏色或系統強調色；未經 Apple 公證。
+- [Starter Kit for Flipper One](https://github.com/jaredwards/flipper-one-starter-kit) - 非官方的 Debian Bash 腳本教學，現在就能在 Raspberry Pi 或 Linux 筆電上執行，並預計可直接搬到 Flipper One：旅行路由器、WireGuard、廣告阻擋、網路測試、Wi-Fi 勘測等。腳本採 MIT 授權；作者另售內容更完整的付費版。
+- [flipper-one-lte](https://github.com/ide/flipper-one-lte) - 研究文章（MIT），探討 Flipper One 能否不靠行動網路數據機，改用 MT7921 Wi-Fi 晶片、USB SDR 擴充模組與內建 eSIM 執行軟體定義的 4G LTE。僅為分析，並非可運作的實作。
 
 ## 相關生態系
 
