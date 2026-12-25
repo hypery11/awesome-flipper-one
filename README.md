@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-118-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--24-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-120-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--25-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -14,17 +14,16 @@ This list tracks what's currently public, what's being worked on, and where to p
 
 ## New this week
 
-Added between 2026-12-18 and 2026-12-24 (derived from git history).
+Added between 2026-12-19 and 2026-12-25 (derived from git history).
 
+- [edk2-rk3576](https://github.com/gahingwoo/edk2-rk3576) - Community EDK2 UEFI firmware for RK3576 boards (ArmSoM CM5-IO, Radxa ROCK 4D, TaishanPi 3M) that boots Linux and Windows 11 on Arm. Flipper One is not among its supported boards; listed as a reference for the same SoC.
 - [flipperone-web-recovery](https://github.com/flipperdevices/flipperone-web-recovery) - Official Chromium WebUSB/Web Serial firmware recovery app for Flipper One: flashes MCU recovery UF2 over PICOBOOT (RP2350), uploads `installer-falcon-loader.bin` over RK3576 MaskROM, and flashes Flipper OS with nothing to install.
-- [pico-kvstore (flipperdevices fork)](https://github.com/flipperdevices/pico-kvstore) - Flipper Devices fork (C, BSD-3-Clause) of `oyama/pico-kvstore`, a lightweight log-structured key-value store for Raspberry Pi Pico (RP2040) and Pico 2 (RP2350).
-- [Flipper One Demo](https://github.com/mkay489/flipper-one-demo) - Independent, interactive web-based Flipper One simulator (TypeScript, MIT) that simulates controls, screen, profiles and apps in one browser tab.
-- [flipper-npu-ids](https://github.com/tjsooley/flipper-npu-ids) - Experimental NPU-assisted packet sniffer and basic intrusion detector (Python) for Flipper One using `rknn-toolkit-lite2` and `onnxruntime`.
 - [FlopaStore](https://github.com/aifadetri/FlopaStore) - Unofficial community app store for FlipCTL (Python): browse a GitHub-hosted catalog on the device screen, install and update Python apps, or add your own HTTPS catalog; some apps can be tried in a desktop browser. Also supports flopaNX.
 - [flopaDrop](https://github.com/aifadetri/flopaDrop) - Unofficial Wi-Fi transfer app for FlipCTL (Python): scan a QR code to send files, paste scripts or install Python apps from a browser, with pairing and each save confirmed on the device. Screenshots come from an ARM64 test system.
 - [Flipper One wallpaper for macOS](https://github.com/ssecsd/flipperone-macos-wallpaper) - Unofficial macOS wallpaper extension (Swift, MIT) that draws the Flipper One desktop dolphin and scrolling device menus live with Metal, in ten colours or your accent colour; not notarized by Apple.
 - [Starter Kit for Flipper One](https://github.com/jaredwards/flipper-one-starter-kit) - Unofficial Bash recipes for Debian that already run on a Raspberry Pi or Linux laptop and are meant to move to Flipper One: travel router, WireGuard, ad blocking, network tests, Wi-Fi survey and more. The scripts are MIT; the author also sells a fuller paid version.
 - [flipper-one-lte](https://github.com/ide/flipper-one-lte) - Research write-up (MIT) on whether Flipper One could run software-defined 4G LTE without a cellular modem, using its MT7921 Wi-Fi chip, the USB SDR add-on and the built-in eSIM. It is analysis only, not a working implementation.
+- [flopaNX](https://github.com/aifadetri/flopaNX) - Experimental, unofficial port that runs Flipper One's FlipCTL interface on a first-generation Nintendo Switch with Switchroot Linux, with Python apps and a Linux desktop in your browser; it does not emulate Flipper One peripherals.
 
 ---
 
@@ -54,15 +53,15 @@ How the entries split between official Flipper Devices sources, community projec
 | [Official resources](#official-resources) | 9 | 0 | 0 |
 | [Sub-projects](#sub-projects) | 7 | 0 | 0 |
 | [Hardware](#hardware) | 10 | 0 | 2 |
-| [Boot, kernel, and userspace](#boot-kernel-and-userspace) | 11 | 3 | 0 |
+| [Boot, kernel, and userspace](#boot-kernel-and-userspace) | 11 | 4 | 0 |
 | [Flipper OS and FlipCTL](#flipper-os-and-flipctl) | 13 | 0 | 0 |
 | [MCU firmware](#mcu-firmware) | 7 | 0 | 0 |
 | [Testing and developer tooling](#testing-and-developer-tooling) | 3 | 2 | 1 |
-| [Community tools](#community-tools) | 0 | 37 | 0 |
+| [Community tools](#community-tools) | 0 | 38 | 0 |
 | [Adjacent ecosystems](#adjacent-ecosystems) | 3 | 1 | 0 |
 | [Community](#community) | 3 | 0 | 0 |
 | [Articles and announcements](#articles-and-announcements) | 4 | 0 | 2 |
-| **Total** | **70** | **43** | **5** |
+| **Total** | **70** | **45** | **5** |
 
 ## Official resources
 
@@ -135,6 +134,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 - [linux-rockchip-npu (formerly linux-rk3576-npu)](https://github.com/gahingwoo/linux-rockchip-npu) - Community mainline bring-up of the RK3576 NPU (the `rocket` driver and Mesa Teflon work) on a Radxa ROCK 4D, with the companion [charsiu](https://github.com/gahingwoo/charsiu) open LLM runtime; not Flipper-specific, but it targets the same SoC Flipper One runs mainline Linux on.
 - [DshanPi-FlipperOS-linux-scripts](https://github.com/UdalovIvanw/DshanPi-FlipperOS-linux-scripts) - Community helper scripts for running Flipper OS on the 100ASK DshanPi A1 (RK3576): they patch the board DTB and BLS boot entries to fix an xhci kernel panic and eMMC CQE errors, and install Realtek RTL8852CE Wi-Fi firmware into every Flipper OS profile; the companion [U-Boot defconfigs](https://github.com/UdalovIvanw/dshanpi-A1-defconfig) include a Flipper OS variant.
 - [Flipper One Development (Morgoth-Operations)](https://github.com/Morgoth-Operations/Flipper-One-Development) - Community notes, build scripts and changes for running and building Flipper OS on a Banana Pi BPI-M5 Pro (the same hardware as the ArmSoM Sige5, Flipper OS target `sige5`) as a stand-in until Flipper One hardware is available: board bring-up from microSD, a Wi-Fi overlay and a working local image build.
+- [edk2-rk3576](https://github.com/gahingwoo/edk2-rk3576) - Community EDK2 UEFI firmware for RK3576 boards (ArmSoM CM5-IO, Radxa ROCK 4D, TaishanPi 3M) that boots Linux and Windows 11 on Arm. Flipper One is not among its supported boards; listed as a reference for the same SoC.
 
 ## Flipper OS and FlipCTL
 
@@ -214,6 +214,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 - [Flipper One wallpaper for macOS](https://github.com/ssecsd/flipperone-macos-wallpaper) - Unofficial macOS wallpaper extension (Swift, MIT) that draws the Flipper One desktop dolphin and scrolling device menus live with Metal, in ten colours or your accent colour; not notarized by Apple.
 - [Starter Kit for Flipper One](https://github.com/jaredwards/flipper-one-starter-kit) - Unofficial Bash recipes for Debian that already run on a Raspberry Pi or Linux laptop and are meant to move to Flipper One: travel router, WireGuard, ad blocking, network tests, Wi-Fi survey and more. The scripts are MIT; the author also sells a fuller paid version.
 - [flipper-one-lte](https://github.com/ide/flipper-one-lte) - Research write-up (MIT) on whether Flipper One could run software-defined 4G LTE without a cellular modem, using its MT7921 Wi-Fi chip, the USB SDR add-on and the built-in eSIM. It is analysis only, not a working implementation.
+- [flopaNX](https://github.com/aifadetri/flopaNX) - Experimental, unofficial port that runs Flipper One's FlipCTL interface on a first-generation Nintendo Switch with Switchroot Linux, with Python apps and a Linux desktop in your browser; it does not emulate Flipper One peripherals.
 
 ## Adjacent ecosystems
 

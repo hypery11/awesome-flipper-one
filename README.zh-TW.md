@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-118-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--24-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-120-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--25-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,17 +14,16 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-12-18 至 2026-12-24 新增項目（依 git 紀錄產生）。
+2026-12-19 至 2026-12-25 新增項目（依 git 紀錄產生）。
 
+- [edk2-rk3576](https://github.com/gahingwoo/edk2-rk3576) - 社群維護的 RK3576 開發板 EDK2 UEFI 韌體（ArmSoM CM5-IO、Radxa ROCK 4D、TaishanPi 3M），可啟動 Linux 與 Windows 11 on Arm。支援清單不含 Flipper One，列在這裡作為同款 SoC 的參考。
 - [flipperone-web-recovery](https://github.com/flipperdevices/flipperone-web-recovery) - 官方 Chromium WebUSB／Web Serial 韌體救援網頁工具，無需安裝任何軟體即可為 Flipper One 恢復韌體：透過 PICOBOOT（RP2350）寫入 MCU 救援 UF2、透過 RK3576 MaskROM 載入 `installer-falcon-loader.bin`，以及刷寫 Flipper OS。
-- [pico-kvstore（flipperdevices 分支）](https://github.com/flipperdevices/pico-kvstore) - Flipper Devices 維護的 `oyama/pico-kvstore` 分支（C，BSD-3-Clause），針對 Raspberry Pi Pico（RP2040）與 Pico 2（RP2350）設計的輕量級日誌結構鍵值儲存庫。
-- [Flipper One Demo](https://github.com/mkay489/flipper-one-demo) - 獨立開發的瀏覽器互動式 Flipper One 模擬器（TypeScript，MIT），可在單一分頁中模擬按鍵控制、螢幕、設定檔與應用程式。
-- [flipper-npu-ids](https://github.com/tjsooley/flipper-npu-ids) - 實驗性的 Flipper One NPU 輔助封包嗅探與基礎入侵偵測工具（Python），使用 `rknn-toolkit-lite2` 與 `onnxruntime`。
 - [FlopaStore](https://github.com/aifadetri/FlopaStore) - 非官方的 FlipCTL 社群應用程式商店（Python）：在裝置螢幕上瀏覽託管於 GitHub 的目錄、安裝與更新 Python 應用程式，或加入自己的 HTTPS 目錄；部分應用程式可在桌面瀏覽器試用。也支援 flopaNX。
 - [flopaDrop](https://github.com/aifadetri/flopaDrop) - 非官方的 FlipCTL Wi-Fi 傳輸應用程式（Python）：掃描 QR code 即可從瀏覽器傳送檔案、貼上腳本或安裝 Python 應用程式，配對與每次儲存都需在裝置上確認。截圖來自 ARM64 測試系統。
 - [Flipper One wallpaper for macOS](https://github.com/ssecsd/flipperone-macos-wallpaper) - 非官方的 macOS 桌布延伸功能（Swift，MIT），以 Metal 即時繪製 Flipper One 桌面的海豚與捲動的裝置選單，提供十種顏色或系統強調色；未經 Apple 公證。
 - [Starter Kit for Flipper One](https://github.com/jaredwards/flipper-one-starter-kit) - 非官方的 Debian Bash 腳本教學，現在就能在 Raspberry Pi 或 Linux 筆電上執行，並預計可直接搬到 Flipper One：旅行路由器、WireGuard、廣告阻擋、網路測試、Wi-Fi 勘測等。腳本採 MIT 授權；作者另售內容更完整的付費版。
 - [flipper-one-lte](https://github.com/ide/flipper-one-lte) - 研究文章（MIT），探討 Flipper One 能否不靠行動網路數據機，改用 MT7921 Wi-Fi 晶片、USB SDR 擴充模組與內建 eSIM 執行軟體定義的 4G LTE。僅為分析，並非可運作的實作。
+- [flopaNX](https://github.com/aifadetri/flopaNX) - 實驗性的非官方移植，在裝有 Switchroot Linux 的初代 Nintendo Switch 上執行 Flipper One 的 FlipCTL 介面，支援 Python 應用程式，並可在瀏覽器開啟 Linux 桌面；不會模擬 Flipper One 的周邊硬體。
 
 ---
 
@@ -54,15 +53,15 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 | [官方資源](#官方資源) | 9 | 0 | 0 |
 | [子專案](#子專案) | 7 | 0 | 0 |
 | [硬體](#硬體) | 10 | 0 | 2 |
-| [開機、核心與使用者空間](#開機核心與使用者空間) | 11 | 3 | 0 |
+| [開機、核心與使用者空間](#開機核心與使用者空間) | 11 | 4 | 0 |
 | [Flipper OS 與 FlipCTL](#flipper-os-與-flipctl) | 13 | 0 | 0 |
 | [MCU 韌體](#mcu-韌體) | 7 | 0 | 0 |
 | [測試與開發工具](#測試與開發工具) | 3 | 2 | 1 |
-| [社群工具](#社群工具) | 0 | 37 | 0 |
+| [社群工具](#社群工具) | 0 | 38 | 0 |
 | [相關生態系](#相關生態系) | 3 | 1 | 0 |
 | [社群](#社群) | 3 | 0 | 0 |
 | [文章與公告](#文章與公告) | 4 | 0 | 2 |
-| **合計** | **70** | **43** | **5** |
+| **合計** | **70** | **45** | **5** |
 
 ## 官方資源
 
@@ -135,6 +134,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [linux-rockchip-npu (formerly linux-rk3576-npu)](https://github.com/gahingwoo/linux-rockchip-npu) - 社群在 Radxa ROCK 4D 上進行的 RK3576 NPU 主線化工作（`rocket` 驅動與 Mesa Teflon），並附帶開源 LLM 執行環境 [charsiu](https://github.com/gahingwoo/charsiu)；並非 Flipper 專屬，但針對的正是 Flipper One 執行主線 Linux 的同一顆 SoC。
 - [DshanPi-FlipperOS-linux-scripts](https://github.com/UdalovIvanw/DshanPi-FlipperOS-linux-scripts) - 社群輔助腳本，讓 Flipper OS 跑在 100ASK DshanPi A1（RK3576）上：修補開發板 DTB 與 BLS 開機項目以修正 xhci 核心崩潰與 eMMC CQE 錯誤，並把 Realtek RTL8852CE Wi-Fi 韌體裝進每個 Flipper OS profile；另附 [U-Boot defconfig](https://github.com/UdalovIvanw/dshanpi-A1-defconfig)，包含 Flipper OS 變體。
 - [Flipper One Development (Morgoth-Operations)](https://github.com/Morgoth-Operations/Flipper-One-Development) - 社群的筆記、建置腳本與修改，在 Flipper One 硬體出貨前，以 Banana Pi BPI-M5 Pro（與 ArmSoM Sige5 相同硬體，Flipper OS 目標名稱 `sige5`）當替代板來執行與建置 Flipper OS：從 microSD 開機的板子 bring-up、Wi-Fi overlay，以及可用的本機映像建置。
+- [edk2-rk3576](https://github.com/gahingwoo/edk2-rk3576) - 社群維護的 RK3576 開發板 EDK2 UEFI 韌體（ArmSoM CM5-IO、Radxa ROCK 4D、TaishanPi 3M），可啟動 Linux 與 Windows 11 on Arm。支援清單不含 Flipper One，列在這裡作為同款 SoC 的參考。
 
 ## Flipper OS 與 FlipCTL
 
@@ -214,6 +214,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [Flipper One wallpaper for macOS](https://github.com/ssecsd/flipperone-macos-wallpaper) - 非官方的 macOS 桌布延伸功能（Swift，MIT），以 Metal 即時繪製 Flipper One 桌面的海豚與捲動的裝置選單，提供十種顏色或系統強調色；未經 Apple 公證。
 - [Starter Kit for Flipper One](https://github.com/jaredwards/flipper-one-starter-kit) - 非官方的 Debian Bash 腳本教學，現在就能在 Raspberry Pi 或 Linux 筆電上執行，並預計可直接搬到 Flipper One：旅行路由器、WireGuard、廣告阻擋、網路測試、Wi-Fi 勘測等。腳本採 MIT 授權；作者另售內容更完整的付費版。
 - [flipper-one-lte](https://github.com/ide/flipper-one-lte) - 研究文章（MIT），探討 Flipper One 能否不靠行動網路數據機，改用 MT7921 Wi-Fi 晶片、USB SDR 擴充模組與內建 eSIM 執行軟體定義的 4G LTE。僅為分析，並非可運作的實作。
+- [flopaNX](https://github.com/aifadetri/flopaNX) - 實驗性的非官方移植，在裝有 Switchroot Linux 的初代 Nintendo Switch 上執行 Flipper One 的 FlipCTL 介面，支援 Python 應用程式，並可在瀏覽器開啟 Linux 桌面；不會模擬 Flipper One 的周邊硬體。
 
 ## 相關生態系
 
