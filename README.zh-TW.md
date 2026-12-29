@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-122-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--28-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-124-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--29-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -14,7 +14,7 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 
 ## 本週新增
 
-2026-12-22 至 2026-12-28 新增項目（依 git 紀錄產生）。
+2026-12-23 至 2026-12-29 新增的條目（依 git 紀錄整理）。
 
 - [edk2-rk3576](https://github.com/gahingwoo/edk2-rk3576) - 社群維護的 RK3576 開發板 EDK2 UEFI 韌體（ArmSoM CM5-IO、Radxa ROCK 4D、TaishanPi 3M），可啟動 Linux 與 Windows 11 on Arm。支援清單不含 Flipper One，列在這裡作為同款 SoC 的參考。
 - [flipperone-lora](https://github.com/flipperdevices/flipperone-lora) - Flipper One LoRa 模組（RP2350 + SX1262 USB LoRa 模組）的官方韌體與應用程式（GPL-3.0）：在第二核心執行 MeshCore 或 Meshtastic，並搭配 Flipper One 上對應的應用程式；另有原始 SX1262 模式，可直接控制無線電、嗅探封包與診斷。
@@ -25,6 +25,8 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [flipper-one-lte](https://github.com/ide/flipper-one-lte) - 研究文章（MIT），探討 Flipper One 能否不靠行動網路數據機，改用 MT7921 Wi-Fi 晶片、USB SDR 擴充模組與內建 eSIM 執行軟體定義的 4G LTE。僅為分析，並非可運作的實作。
 - [flopaNX](https://github.com/aifadetri/flopaNX) - 實驗性的非官方移植，在裝有 Switchroot Linux 的初代 Nintendo Switch 上執行 Flipper One 的 FlipCTL 介面，支援 Python 應用程式，並可在瀏覽器開啟 Linux 桌面；不會模擬 Flipper One 的周邊硬體。
 - [FlipperOneEmu](https://github.com/krisgr963/FlipperOneEmu) - 非官方的 QEMU 機器（C，BSD-3-Clause），同時模擬 Flipper One 的兩顆晶片 RP2350 MCU 與 RK3576，並執行未修改的韌體：MCU 韌體、RP2350 開機 ROM 與已發布的 Flipper OS 映像。為 FlipperZeroEmu 的姊妹專案，並非 Flipper Devices 官方製作。
+- [Flipper One Walkie-Talkie](https://github.com/mrseal392/Flipper-one-walkie-talkie) - 適用 Linux 與 Flipper One 的按鍵通話 Codec2 語音無線電與文字訊息工具（MIT），透過 Meshtastic LoRa 傳輸，具抖動緩衝、GPIO 或鍵盤 PTT，並在本機保存聯絡人與訊息串。
+- [TETRA Decoder for the Flipper One](https://github.com/Kryptoxic/flipperone-tetra-decoder) - Flipper One 的純接收 TETRA 解碼器（AGPL-3.0），透過 USB-A 連接 SDR（RTL-SDR、Airspy、HackRF、SDRplay）：搜尋載波、辨識網路、追蹤通話與訊息，並播放未加密的語音。
 
 ---
 
@@ -58,11 +60,11 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 | [Flipper OS 與 FlipCTL](#flipper-os-與-flipctl) | 13 | 0 | 0 |
 | [MCU 韌體](#mcu-韌體) | 8 | 0 | 0 |
 | [測試與開發工具](#測試與開發工具) | 3 | 2 | 1 |
-| [社群工具](#社群工具) | 0 | 39 | 0 |
+| [社群工具](#社群工具) | 0 | 41 | 0 |
 | [相關生態系](#相關生態系) | 3 | 1 | 0 |
 | [社群](#社群) | 3 | 0 | 0 |
 | [文章與公告](#文章與公告) | 4 | 0 | 2 |
-| **合計** | **71** | **46** | **5** |
+| **合計** | **71** | **48** | **5** |
 
 ## 官方資源
 
@@ -218,6 +220,8 @@ Flipper One **和 Flipper Zero 不是同一台裝置**。Flipper Zero 主打離�
 - [flipper-one-lte](https://github.com/ide/flipper-one-lte) - 研究文章（MIT），探討 Flipper One 能否不靠行動網路數據機，改用 MT7921 Wi-Fi 晶片、USB SDR 擴充模組與內建 eSIM 執行軟體定義的 4G LTE。僅為分析，並非可運作的實作。
 - [flopaNX](https://github.com/aifadetri/flopaNX) - 實驗性的非官方移植，在裝有 Switchroot Linux 的初代 Nintendo Switch 上執行 Flipper One 的 FlipCTL 介面，支援 Python 應用程式，並可在瀏覽器開啟 Linux 桌面；不會模擬 Flipper One 的周邊硬體。
 - [FlipperOneEmu](https://github.com/krisgr963/FlipperOneEmu) - 非官方的 QEMU 機器（C，BSD-3-Clause），同時模擬 Flipper One 的兩顆晶片 RP2350 MCU 與 RK3576，並執行未修改的韌體：MCU 韌體、RP2350 開機 ROM 與已發布的 Flipper OS 映像。為 FlipperZeroEmu 的姊妹專案，並非 Flipper Devices 官方製作。
+- [Flipper One Walkie-Talkie](https://github.com/mrseal392/Flipper-one-walkie-talkie) - 適用 Linux 與 Flipper One 的按鍵通話 Codec2 語音無線電與文字訊息工具（MIT），透過 Meshtastic LoRa 傳輸，具抖動緩衝、GPIO 或鍵盤 PTT，並在本機保存聯絡人與訊息串。
+- [TETRA Decoder for the Flipper One](https://github.com/Kryptoxic/flipperone-tetra-decoder) - Flipper One 的純接收 TETRA 解碼器（AGPL-3.0），透過 USB-A 連接 SDR（RTL-SDR、Airspy、HackRF、SDRplay）：搜尋載波、辨識網路、追蹤通話與訊息，並播放未加密的語音。
 
 ## 相關生態系
 
