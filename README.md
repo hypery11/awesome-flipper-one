@@ -2,7 +2,7 @@
 
 ![Awesome Flipper One](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-124-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--29-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-125-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--30-brightgreen)](https://github.com/hypery11/awesome-flipper-one/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-flipper-one/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -14,19 +14,17 @@ This list tracks what's currently public, what's being worked on, and where to p
 
 ## New this week
 
-Added between 2026-12-23 and 2026-12-29 (derived from git history).
+Added between 2026-12-24 and 2026-12-30 (derived from git history).
 
 - [edk2-rk3576](https://github.com/gahingwoo/edk2-rk3576) - Community EDK2 UEFI firmware for RK3576 boards (ArmSoM CM5-IO, Radxa ROCK 4D, TaishanPi 3M) that boots Linux and Windows 11 on Arm. Flipper One is not among its supported boards; listed as a reference for the same SoC.
 - [flipperone-lora](https://github.com/flipperdevices/flipperone-lora) - Official firmware and apps (GPL-3.0) for the Flipper One LoRa Module, an RP2350 + SX1262 USB LoRa module: runs MeshCore or Meshtastic on the second core with the matching app on Flipper One, plus a raw SX1262 mode for direct radio control, packet sniffing and diagnostics.
-- [FlopaStore](https://github.com/aifadetri/FlopaStore) - Unofficial community app store for FlipCTL (Python): browse a GitHub-hosted catalog on the device screen, install and update Python apps, or add your own HTTPS catalog; some apps can be tried in a desktop browser. Also supports flopaNX.
-- [flopaDrop](https://github.com/aifadetri/flopaDrop) - Unofficial Wi-Fi transfer app for FlipCTL (Python): scan a QR code to send files, paste scripts or install Python apps from a browser, with pairing and each save confirmed on the device. Screenshots come from an ARM64 test system.
-- [Flipper One wallpaper for macOS](https://github.com/ssecsd/flipperone-macos-wallpaper) - Unofficial macOS wallpaper extension (Swift, MIT) that draws the Flipper One desktop dolphin and scrolling device menus live with Metal, in ten colours or your accent colour; not notarized by Apple.
 - [Starter Kit for Flipper One](https://github.com/jaredwards/flipper-one-starter-kit) - Unofficial Bash recipes for Debian that already run on a Raspberry Pi or Linux laptop and are meant to move to Flipper One: travel router, WireGuard, ad blocking, network tests, Wi-Fi survey and more. The scripts are MIT; the author also sells a fuller paid version.
 - [flipper-one-lte](https://github.com/ide/flipper-one-lte) - Research write-up (MIT) on whether Flipper One could run software-defined 4G LTE without a cellular modem, using its MT7921 Wi-Fi chip, the USB SDR add-on and the built-in eSIM. It is analysis only, not a working implementation.
 - [flopaNX](https://github.com/aifadetri/flopaNX) - Experimental, unofficial port that runs Flipper One's FlipCTL interface on a first-generation Nintendo Switch with Switchroot Linux, with Python apps and a Linux desktop in your browser; it does not emulate Flipper One peripherals.
 - [FlipperOneEmu](https://github.com/krisgr963/FlipperOneEmu) - Unofficial QEMU machine (C, BSD-3-Clause) that emulates both Flipper One chips, the RP2350 MCU and the RK3576, running unmodified firmware: the MCU firmware, the RP2350 boot ROM and published Flipper OS images. Sibling of FlipperZeroEmu; not made by Flipper Devices.
 - [Flipper One Walkie-Talkie](https://github.com/mrseal392/Flipper-one-walkie-talkie) - Push-to-talk Codec2 voice radio and text messenger (MIT) for Linux and the Flipper One over Meshtastic LoRa, with jitter buffer, GPIO or keyboard PTT and locally saved contacts and threads.
 - [TETRA Decoder for the Flipper One](https://github.com/Kryptoxic/flipperone-tetra-decoder) - Receive-only TETRA decoder (AGPL-3.0) for the Flipper One using an SDR on its USB-A port (RTL-SDR, Airspy, HackRF, SDRplay): finds carriers, identifies networks, follows calls and messages and plays unencrypted speech.
+- [mt7921-iq-tx](https://github.com/Marq-Dev/mt7921-iq-tx) - Research project (MIT) for arbitrary I/Q transmit on the MediaTek MT7921AU, the Wi-Fi chip in the Flipper One and common USB adapters, the transmit counterpart to BirriaSDR: an open on-chip program, host tools, a register map, conducted measurements and a list of unknowns; measurements so far come from one USB adapter over a cable.
 
 ---
 
@@ -60,11 +58,11 @@ How the entries split between official Flipper Devices sources, community projec
 | [Flipper OS and FlipCTL](#flipper-os-and-flipctl) | 13 | 0 | 0 |
 | [MCU firmware](#mcu-firmware) | 8 | 0 | 0 |
 | [Testing and developer tooling](#testing-and-developer-tooling) | 3 | 2 | 1 |
-| [Community tools](#community-tools) | 0 | 41 | 0 |
+| [Community tools](#community-tools) | 0 | 42 | 0 |
 | [Adjacent ecosystems](#adjacent-ecosystems) | 3 | 1 | 0 |
 | [Community](#community) | 3 | 0 | 0 |
 | [Articles and announcements](#articles-and-announcements) | 4 | 0 | 2 |
-| **Total** | **71** | **48** | **5** |
+| **Total** | **71** | **49** | **5** |
 
 ## Official resources
 
@@ -222,6 +220,7 @@ Development is split across seven GitHub repositories. Each has its own Kanban, 
 - [FlipperOneEmu](https://github.com/krisgr963/FlipperOneEmu) - Unofficial QEMU machine (C, BSD-3-Clause) that emulates both Flipper One chips, the RP2350 MCU and the RK3576, running unmodified firmware: the MCU firmware, the RP2350 boot ROM and published Flipper OS images. Sibling of FlipperZeroEmu; not made by Flipper Devices.
 - [Flipper One Walkie-Talkie](https://github.com/mrseal392/Flipper-one-walkie-talkie) - Push-to-talk Codec2 voice radio and text messenger (MIT) for Linux and the Flipper One over Meshtastic LoRa, with jitter buffer, GPIO or keyboard PTT and locally saved contacts and threads.
 - [TETRA Decoder for the Flipper One](https://github.com/Kryptoxic/flipperone-tetra-decoder) - Receive-only TETRA decoder (AGPL-3.0) for the Flipper One using an SDR on its USB-A port (RTL-SDR, Airspy, HackRF, SDRplay): finds carriers, identifies networks, follows calls and messages and plays unencrypted speech.
+- [mt7921-iq-tx](https://github.com/Marq-Dev/mt7921-iq-tx) - Research project (MIT) for arbitrary I/Q transmit on the MediaTek MT7921AU, the Wi-Fi chip in the Flipper One and common USB adapters, the transmit counterpart to BirriaSDR: an open on-chip program, host tools, a register map, conducted measurements and a list of unknowns; measurements so far come from one USB adapter over a cable.
 
 ## Adjacent ecosystems
 
